@@ -18,4 +18,6 @@ Refer to the following URL for more documentation.
 
 ## Release note
 * [[RelNote20150215]]
+* [[RelNote20141223]]
+
 
