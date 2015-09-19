@@ -3,6 +3,9 @@
 日本の某テクノポップユニットが好きすぎて、プログラミング言語の名前に彼女達のユニット名をお借りしてしまいました。
 
 ## Announce
+* 2015/09/20 のっち誕生日バージョン(0.7.0 tag: PRFM_20150920_N27) リリース!!
+[https://github.com/mitchan0321/perfume/tree/PRFM_20150920_N27]
+(https://github.com/mitchan0321/perfume/tree/PRFM_20150920_N27)
 * 2015/08/09 Perfume検定試験記念バージョンリリース(0.6.0 tag: PRFM_20150809) リリース!!
 [https://github.com/mitchan0321/perfume/tree/PRFM_20150809]
 (https://github.com/mitchan0321/perfume/tree/PRFM_20150809)
@@ -20,6 +23,7 @@ Refer to the following URL for more documentation.
 [https://github.com/mitchan0321/perfume/blob/master/doc/manual.pdf](https://github.com/mitchan0321/perfume/blob/master/doc/manual.pdf?raw=true)
 
 ## Release note
+* [[RelNote20150920]]
 * [[RelNote20150809]]
 * [[RelNote20150215]]
 * [[RelNote20141223]]
