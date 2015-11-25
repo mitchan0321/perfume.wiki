@@ -18,9 +18,14 @@
 
 ## Document
 Refer to the following URL for more documentation.
-
+* [[デバッガの使い方]]
+* [[ファイル入出力と改行コード]]
+* [[pipeの解説]]
 * PDF manual
 [https://github.com/mitchan0321/perfume/blob/master/doc/manual.pdf](https://github.com/mitchan0321/perfume/blob/master/doc/manual.pdf?raw=true)
+
+## Tips
+* [[FreeBSD-10.1RLEASE以前のバージョンでコルーチンスタックを増やす]]
 
 ## Release note
 * [[RelNote20150920]]
