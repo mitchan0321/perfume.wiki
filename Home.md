@@ -19,7 +19,7 @@
 ## Document
 Refer to the following URL for more documentation.
 * PDF manual
-[https://github.com/mitchan0321/perfume/blob/master/doc/manual.pdf](https://github.com/mitchan0321/perfume/blob/master/doc/manual.pdf?raw=true)
+[https://github.com/mitchan0321/perfume/raw/master/doc/manual.pdf](https://github.com/mitchan0321/perfume/raw/master/doc/manual.pdf)
 * [[デバッガの使い方]]
 * [[ファイル入出力と改行コード]]
 * [[pipeの解説]]
