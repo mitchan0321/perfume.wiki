@@ -33,4 +33,6 @@ Refer to the following URL for more documentation.
 * [[RelNote20150215]]
 * [[RelNote20141223]]
 
+## [[サンプル]]
+
 ## [[おぼえがき]]
