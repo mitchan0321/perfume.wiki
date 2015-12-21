@@ -28,6 +28,7 @@ Refer to the following URL for more documentation.
 * [[FreeBSD-10.1RLEASE以前のバージョンでコルーチンスタックを増やす]]
 
 ## Release note
+* [[RelNote20151223]]
 * [[RelNote20150920]]
 * [[RelNote20150809]]
 * [[RelNote20150215]]
