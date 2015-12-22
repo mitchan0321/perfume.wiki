@@ -3,6 +3,9 @@
 日本の某テクノポップユニットが好きすぎて、プログラミング言語の名前に彼女達のユニット名を付けてしまいました。
 
 ## Announce
+* 2015/12/23 かしゆか誕生日バージョン(0.8.0 tag: PRFM_20151223_K27) リリース!!
+[https://github.com/mitchan0321/perfume/tree/PRFM_20151223_K27]
+(https://github.com/mitchan0321/perfume/tree/PRFM_20151223_K27)
 * 2015/09/20 のっち誕生日バージョン(0.7.0 tag: PRFM_20150920_N27) リリース!!
 [https://github.com/mitchan0321/perfume/tree/PRFM_20150920_N27]
 (https://github.com/mitchan0321/perfume/tree/PRFM_20150920_N27)
