@@ -2,6 +2,11 @@
 
 日本の某テクノポップユニットが好きすぎて、プログラミング言語の名前に彼女達のユニット名を付けてしまいました。
 
+## 最新版
+最新版は PRFM_20151231 (0.8.0_p1) です。
+[https://github.com/mitchan0321/perfume/tree/PRFM_20151231]
+(https://github.com/mitchan0321/perfume/tree/PRFM_20151231)
+
 ## Announce
 * 2015/12/23 かしゆか誕生日バージョン(0.8.0 tag: PRFM_20151223_K27) リリース!!
 [https://github.com/mitchan0321/perfume/tree/PRFM_20151223_K27]
@@ -23,12 +28,9 @@
 Refer to the following URL for more documentation.
 * PDF manual
 [https://github.com/mitchan0321/perfume/raw/master/doc/manual.pdf](https://github.com/mitchan0321/perfume/raw/master/doc/manual.pdf)
+* [[pipeの解説]]
 * [[デバッガの使い方]]
 * [[ファイル入出力と改行コード]]
-* [[pipeの解説]]
-
-## Tips
-* [[FreeBSD-10.1RLEASE以前のバージョンでコルーチンスタックを増やす]]
 
 ## Release note
 * [[RelNote20151223]]
@@ -39,4 +41,8 @@ Refer to the following URL for more documentation.
 
 ## [[サンプル]]
 
+## Tips
+* [[FreeBSD-10.1RLEASE以前のバージョンでコルーチンスタックを増やす]]
+
 ## [[おぼえがき]]
+
