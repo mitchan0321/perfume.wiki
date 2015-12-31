@@ -41,8 +41,7 @@ Refer to the following URL for more documentation.
 
 ## [[サンプル]]
 
-## Tips
-* [[FreeBSD-10.1RLEASE以前のバージョンでコルーチンスタックを増やす]]
+## [[Tips]]
 
 ## [[おぼえがき]]
 
