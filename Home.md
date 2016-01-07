@@ -3,7 +3,7 @@
 日本の某テクノポップユニットが好きすぎて、プログラミング言語の名前に彼女達のユニット名を付けてしまいました。
 
 ## 最新版
-最新版は PRFM_20151231 (0.8.1_p2) です。
+最新版は PRFM_20160107 (0.8.1_p2) です。
 [https://github.com/mitchan0321/perfume/tree/PRFM_20160107]
 (https://github.com/mitchan0321/perfume/tree/PRFM_20160107)
 
