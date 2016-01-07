@@ -3,9 +3,9 @@
 日本の某テクノポップユニットが好きすぎて、プログラミング言語の名前に彼女達のユニット名を付けてしまいました。
 
 ## 最新版
-最新版は PRFM_20151231 (0.8.1_p1) です。
-[https://github.com/mitchan0321/perfume/tree/PRFM_20151231]
-(https://github.com/mitchan0321/perfume/tree/PRFM_20151231)
+最新版は PRFM_20151231 (0.8.1_p2) です。
+[https://github.com/mitchan0321/perfume/tree/PRFM_20160107]
+(https://github.com/mitchan0321/perfume/tree/PRFM_20160107)
 
 ## Announce
 * 2015/12/23 かしゆか誕生日バージョン(0.8.0 tag: PRFM_20151223_K27) リリース!!
