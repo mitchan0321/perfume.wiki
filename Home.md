@@ -25,7 +25,6 @@
 (https://github.com/mitchan0321/perfume/tree/PRFM_20141223_K26)
 
 ## Document
-Refer to the following URL for more documentation.
 * [PDF manual](https://github.com/mitchan0321/perfume/raw/master/doc/manual.pdf)
 * [[pipeの解説]]
 * [[デバッガの使い方]]
