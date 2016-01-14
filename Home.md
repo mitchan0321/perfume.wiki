@@ -26,6 +26,7 @@
 
 ## Document
 * [PDF manual](https://github.com/mitchan0321/perfume/raw/master/doc/manual.pdf)
+* [[サンプル]]
 * [[pipeの解説]]
 * [[デバッガの使い方]]
 * [[ファイル入出力と改行コード]]
@@ -38,7 +39,6 @@
 * [[RelNote20141223]]
 
 ## その他
-* [[サンプル]]
 * [[Tips]]
 * [[おぼえがき]]
 
