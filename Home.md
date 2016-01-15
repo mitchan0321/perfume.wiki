@@ -11,14 +11,19 @@
 ## Announce
 * 2015/12/23 かしゆか誕生日バージョン(0.8.0 tag: PRFM_20151223_K27) リリース!!    
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20151223_K27)
+ [ReleaseNote](https://github.com/mitchan0321/perfume/wiki/RelNote20151223)
 * 2015/09/20 のっち誕生日バージョン(0.7.0 tag: PRFM_20150920_N27) リリース!!   
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20150920_N27)
+ [ReleaseNote](https://github.com/mitchan0321/perfume/wiki/RelNote20150920)
 * 2015/08/09 Perfume検定試験記念バージョンリリース(0.6.0 tag: PRFM_20150809) リリース!!   
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20150809)
+ [ReleaseNote](https://github.com/mitchan0321/perfume/wiki/RelNote20150809)
 * 2015/02/15 あ～ちゃん誕生日バージョン(0.5.0 tag: PRFM_20150215_A26)リリース!!   
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20150215_A26)
+ [ReleaseNote](https://github.com/mitchan0321/perfume/wiki/RelNote20150215)
 * 2014/12/23 かしゆか誕生日バージョン(0.4.0 tag: PRFM_20141223_K26)リリース!!   
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20141223_K26)
+ [ReleaseNote](https://github.com/mitchan0321/perfume/wiki/RelNote20141223)
 
 ## Document
 * [PDF manual](https://github.com/mitchan0321/perfume/raw/master/doc/manual.pdf)
@@ -37,4 +42,3 @@
 ## その他
 * [[Tips]]
 * [[おぼえがき]]
-
