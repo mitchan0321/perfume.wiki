@@ -5,8 +5,8 @@
 ## 最新版
 最新版は 0.8.1_p2 (PRFM_20160107) です。   
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20160107)
- [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20160107.zip)
  [[ReleaseNote]]
+ [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20160107.zip)
 
 ## Announce
 * 2015/12/23 かしゆか誕生日バージョン(0.8.0 tag: PRFM_20151223_K27) リリース!!    
