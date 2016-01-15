@@ -3,22 +3,22 @@
 日本の某テクノポップユニットが好きすぎて、プログラミング言語の名前に彼女達のユニット名を付けてしまいました。
 
 ## 最新版
-最新版は 0.8.1_p2 (PRFM_20160107) です。
-[Source](https://github.com/mitchan0321/perfume/tree/PRFM_20160107)
-[Download](https://github.com/mitchan0321/perfume/archive/PRFM_20160107.zip)
-[[ReleaseNote]]
+最新版は 0.8.1_p2 (PRFM_20160107) です。   
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20160107)
+ [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20160107.zip)
+ [[ReleaseNote]]
 
 ## Announce
-* 2015/12/23 かしゆか誕生日バージョン(0.8.0 tag: PRFM_20151223_K27) リリース!!
-[Source](https://github.com/mitchan0321/perfume/tree/PRFM_20151223_K27)
-* 2015/09/20 のっち誕生日バージョン(0.7.0 tag: PRFM_20150920_N27) リリース!!
-[Source](https://github.com/mitchan0321/perfume/tree/PRFM_20150920_N27)
-* 2015/08/09 Perfume検定試験記念バージョンリリース(0.6.0 tag: PRFM_20150809) リリース!!
-[Source](https://github.com/mitchan0321/perfume/tree/PRFM_20150809)
-* 2015/02/15 あ～ちゃん誕生日バージョン(0.5.0 tag: PRFM_20150215_A26)リリース!!
-[Source](https://github.com/mitchan0321/perfume/tree/PRFM_20150215_A26)
-* 2014/12/23 かしゆか誕生日バージョン(0.4.0 tag: PRFM_20141223_K26)リリース!!
-[Source](https://github.com/mitchan0321/perfume/tree/PRFM_20141223_K26)
+* 2015/12/23 かしゆか誕生日バージョン(0.8.0 tag: PRFM_20151223_K27) リリース!!    
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20151223_K27)
+* 2015/09/20 のっち誕生日バージョン(0.7.0 tag: PRFM_20150920_N27) リリース!!   
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20150920_N27)
+* 2015/08/09 Perfume検定試験記念バージョンリリース(0.6.0 tag: PRFM_20150809) リリース!!   
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20150809)
+* 2015/02/15 あ～ちゃん誕生日バージョン(0.5.0 tag: PRFM_20150215_A26)リリース!!   
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20150215_A26)
+* 2014/12/23 かしゆか誕生日バージョン(0.4.0 tag: PRFM_20141223_K26)リリース!!   
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20141223_K26)
 
 ## Document
 * [PDF manual](https://github.com/mitchan0321/perfume/raw/master/doc/manual.pdf)
