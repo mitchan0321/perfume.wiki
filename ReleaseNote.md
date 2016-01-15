@@ -9,4 +9,18 @@
 * lib/Pipe.prfm: INFILE, OUTFILE, CO-MODE をグローバル変数化。
 * lib/Pipe.prfm: 未定義変数を参照するバグを修正。
 * lib/exec.prfm, lib/pipe.exec: グローバル変数の参照方法を変更(true?/false?)。
-* 
+* lib/interp.prfm: INTERACTIVE モードを設定するように変更。
+* interp.c: -c "command" によりコマンドを実行できるように変更。また、バッチモードのときは result を表示しないように変更。
+* setup.toy を読むところを setup.prfm を読むように修正。
+
+## 0.8.1_p1 (2015/12/31)
+* lib/pipe.prfm, lib/Pipe.prfm: 最後のブロックが終了しても pipe が終了しないバグを修正。
+
+## 0.8.1_p2 (2016/1/7)
+* ドキュメントの修正。
+* setup.prfm, lib/util.prfm: unknown, load-func, load-class のバグ修正。
+
+## 0.8.1_p3 (2016/1/14)
+* lib/Pipe.prfm -> lib/PipeWrapper.prfm, lib/pipe.prfm: Pipe.prfm のクラス名、ファイル名を PipeWrapper.prfm に変更
+
+
