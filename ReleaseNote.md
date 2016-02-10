@@ -23,4 +23,7 @@
 ## 0.8.1_p3 (2016/1/14)
 * lib/Pipe.prfm -> lib/PipeWrapper.prfm, lib/pipe.prfm: Pipe.prfm のクラス名、ファイル名を PipeWrapper.prfm に変更
 
-
+## 0.8.1_p4 (2016/2/2)
+* perfumesh -c のパラメータ数が1以外のときのエラー処理を追加。
+* lib/tarai-slow.prfm を最適化。
+* misc/ にその他のファイルを整理。
