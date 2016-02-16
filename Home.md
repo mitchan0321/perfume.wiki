@@ -3,12 +3,15 @@
 日本の某テクノポップユニットが好きすぎて、プログラミング言語の名前に彼女達のユニット名を付けてしまいました。
 
 ## 最新版
-最新版は 0.8.1_p4 (PRFM_20160202) です。   
- [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20160202)
+最新版は 0.9.0 (PRFM_20160216) です。   
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20160216_A27)
  / [[ReleaseNote]]
- / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20160202.zip)
+ / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20160216_A27.zip)
 
 ## Announce
+* 2016/2/15 あ～ちゃん誕生日バージョン(0.9.0 tag: PRFM_20160215_A27) リリース!!    
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20160215_A27)
+ / [ReleaseNote](https://github.com/mitchan0321/perfume/wiki/RelNote20160215)
 * 2015/12/23 かしゆか誕生日バージョン(0.8.0 tag: PRFM_20151223_K27) リリース!!    
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20151223_K27)
  / [ReleaseNote](https://github.com/mitchan0321/perfume/wiki/RelNote20151223)
