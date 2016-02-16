@@ -27,3 +27,9 @@
 * perfumesh -c のパラメータ数が1以外のときのエラー処理を追加。
 * lib/tarai-slow.prfm を最適化。
 * misc/ にその他のファイルを整理。
+
+## 0.9.0 (2016/2/15)
+* String::clean - 文字列データの前後の空白とスペース以外の空白文字を除去する。
+* String::upper - アルファベットを大文字に。
+* String::lower - アルファベットを小文字に。
+* lib/http-get.prfm - シンプルなhttpアクセス関数。
