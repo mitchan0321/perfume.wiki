@@ -4,9 +4,9 @@
 
 ## 最新版
 最新版は 0.9.0 (PRFM_20160216) です。   
- [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20160216_A27)
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20160215_A27)
  / [[ReleaseNote]]
- / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20160216_A27.zip)
+ / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20160215_A27.zip)
 
 ## Announce
 * 2016/2/15 あ～ちゃん誕生日バージョン(0.9.0 tag: PRFM_20160215_A27) リリース!!    
