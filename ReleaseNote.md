@@ -33,3 +33,16 @@
 * String::upper - アルファベットを大文字に。
 * String::lower - アルファベットを小文字に。
 * lib/http-get.prfm - シンプルなhttpアクセス関数。
+
+## 0.9.1 (2016/3/2)
+* lib/exec.prfm - 外部プロセスが実行できないときは終了コードとして255を返却するようにした。
+* lib/http-get.prfm - リクエストURLを変更した。
+* lib/lsort.prfm - 副作用を無くした。
+
+## 0.9.2 (2016/3/12)
+* time コマンドに count: オプションを追加。最小時間、最大時間、合計時間、平均時間を表示するようにした。
+* if コマンドに新しい書式: if cond then-block else-block のキーワードパラメータを使用しない形式を導入した。
+* loop コマンドに新しい書式: loop do: block 形式を導入した。
+* tag? コマンド、tag ユーティリティを導入した。
+* その他サンプルコード(lib/fib*.prfm、lib/tarai*.prfm) の修正を行った。
+
