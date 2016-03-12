@@ -44,5 +44,5 @@
 * if コマンドに新しい書式: if cond then-block else-block のキーワードパラメータを使用しない形式を導入した。
 * loop コマンドに新しい書式: loop do: block 形式を導入した。
 * tag? コマンド、tag ユーティリティを導入した。
-* その他サンプルコード(lib/fib*.prfm、lib/tarai*.prfm) の修正を行った。
+* その他サンプルコード(lib/fib\*.prfm、lib/tarai\*.prfm) の修正を行った。
 
