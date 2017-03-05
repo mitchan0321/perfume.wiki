@@ -1,3 +1,14 @@
+以前からUNIXのdiffコマンドのアルゴリズムに興味があったのでPerfumeで実装してみました。
+
+diffとはテキストファイルの行単位の差異を調べて違う部分を表示してくれるアレですね。
+
+アルゴリズムを調べるにあたって以下のサイトを参照にしました。
+* [レコメンデーションとエディットグラフ ](http://www.atmarkit.co.jp/ait/articles/0905/01/news097_2.html)
+* [文書比較（diff）アルゴリズム](http://hp.vector.co.jp/authors/VA007799/viviProg/doc5.htm)
+
+これらの文書を読んで、ふたつのテキスト間の差異をエディットグラフという構造で表すということがわかりました。
+
+
       1: defun diff (bpath apath display-graph: disp) {
       2:     b-src ::= vector(-1);     # before file id array and append never match mark every source list top
       3:     a-src ::= vector(-2);     # after file id array and append never match mark every source list top
