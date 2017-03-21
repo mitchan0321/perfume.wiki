@@ -53,5 +53,5 @@
 * File クラスに set-encoding プロパティを追加。
 * String::uexport (内部文字コードを Unicode 文字コードとしてエクスポート)、String::uimport! (Unicode 文字コードを文字列にインポート) を追加。
 * File::set-encoding、File::set-input-encoding、File::set-output-encoding を追加。
-* 広域変数に FILE_DEFAULT_ENCODING(File オブジェクトに設定されるエンコーディングの既定値)、SCRIPT_DEFAULT_ENCODING(スクリプト読み込み時に使用されるエンコーディングの既定値)を追加。
+* 広域変数に DEFAULT_FILE_ENCODING(File オブジェクトに設定されるエンコーディングの既定値)、DEFAULT_SCRIPT_ENCODING(スクリプト読み込み時に使用されるエンコーディングの既定値)を追加。
 * パーサーのバグ修正。
