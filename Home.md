@@ -9,7 +9,8 @@
  / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20170321_OMAPERO15.zip)
 
 ## Announce
-* 2017/3/21 Perfume インディーズデビュー OMAJINAI★ペロリリリース 15周年記念バージョンリリース!! [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20170321_OMAPERO15) / [[ReleaseNote]]
+* 2017/3/21 Perfume インディーズデビュー OMAJINAI★ペロリリリース 15周年記念バージョンリリース!!
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20170321_OMAPERO15) / [[ReleaseNote]]
 * 2016/2/15 あ～ちゃん誕生日バージョン(0.9.0 tag: PRFM_20160215_A27) リリース!!
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20160215_A27)
  / [ReleaseNote](https://github.com/mitchan0321/perfume/wiki/RelNote20160215)
