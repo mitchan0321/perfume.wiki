@@ -47,7 +47,7 @@
 * その他サンプルコード(lib/fib\*.prfm、lib/tarai\*.prfm) の修正を行った。
 
 ## 1.0.0 (2017/03/21)
-* 文字列の内部コードを Unicode(UTF-32) に変更。内部文字コードセットは Unicode(UTF-32)となり、エンコーディングとしては、UTF-8、EUC-JP、Shift-JIS および RAW を用意。
+* 文字列の内部コードを Unicode(UTF-32) に変更。エンコーディングとしては、UTF-8、EUC-JP、Shift-JIS および RAW を用意。エンコーダーはFileクラスに実装。
 * File クラスに encoding プロパティを追加。
 * String::uexport (内部文字コードを Unicode 文字コードとしてエクスポート)、String::uimport! (Unicode 文字コードを文字列にインポート) を追加。
 * File::set-encoding、File::set-input-encoding、File::set-output-encoding を追加。
