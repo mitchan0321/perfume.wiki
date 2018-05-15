@@ -13,4 +13,4 @@
 * 文字リテラル： 'x' -> L'x'
 * 文字列リテラル： "xxx" -> L"xxx"
 * 文字列関数の変更：
-** strlen -> wcslen
+ * strlen -> wcslen
