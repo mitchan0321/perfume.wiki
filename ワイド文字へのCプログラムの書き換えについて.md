@@ -9,4 +9,8 @@
 また、内部コードはUNICOCEとすることにしました。
 この変更にあたってプログラムに施した書き換え内容について以下メモにまとめます。
 
-
+* 文字列のアロケート方法： GC_MALLOC(size) -> GC_MALLOC(size*sizeof(wchar_t))
+* 文字リテラル： 'x' -> L'x'
+* 文字列リテラル： "xxx" -> L"xxx"
+* 文字列関数の変更：
+** strlen -> wcslen
