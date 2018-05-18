@@ -66,3 +66,4 @@
 * host-address-string 補助関数を追加。
 * C言語風 for シンタックスを追加。
 * Integer::sqrt、Real::sqrt に負数を指定した際のバグを修正。
+* マニュアルを最新化。
