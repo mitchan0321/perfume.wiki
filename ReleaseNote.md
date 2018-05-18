@@ -53,3 +53,16 @@
 * File::set-encoding、File::set-input-encoding、File::set-output-encoding を追加。
 * 広域変数に DEFAULT_FILE_ENCODING(File オブジェクトに設定されるエンコーディングの既定値)、DEFAULT_SCRIPT_ENCODING(スクリプト読み込み時に使用されるエンコーディングの既定値)を追加。
 * パーサーのバグ修正。
+
+## 1.1.1 (2018/05/17)
+* condコマンド内でcontinueを使用した際のバグを修正。
+* refコマンドを追加。
+* 次の関数　Integer::nextprime、Integer::sqrt、Integer::neg、Integer::abs、Real::neg、Real::abs を追加。
+* Real の文字列表記方法を変更。
+* Dict::keys、Dict::pairs に :string スイッチを追加。このスイッチを指定することにより、キー値を文字列型で返すことが可能。
+* tryコマンドの本体ブロック中でbreakした際に、tryコマンドの戻り値をCTRL_BREAKとするように修正。
+* TCP/IP に関連して、次のコマンドを追加： accept、close、select、socket-server
+* connectコマンドに、次のオプションを追加： bind-address:、bind-port:
+* host-address-string 補助関数を追加。
+* C言語風 for シンタックスを追加。
+* Integer::sqrt、Real::sqrt に負数を指定した際のバグを修正。
