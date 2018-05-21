@@ -55,12 +55,12 @@
 * パーサーのバグ修正。
 
 ## 1.1.1 (2018/05/17)
-* TCP/IP に関連して、次のコマンドを追加： accept、close、select、socket-server
+* TCP/IP に関する次のコマンドを追加： accept、close、select、socket-server
 * connectコマンドに、次のオプションを追加： bind-address:、bind-port:
-* Dict::keys、Dict::pairs に :string スイッチを追加。このスイッチを指定することにより、キー値を文字列型で返すことが可能。
-* 次の関数　Integer::nextprime、Integer::sqrt、Integer::neg、Integer::abs、Real::neg、Real::abs を追加。
-* refコマンドを追加。
 * host-address-string 補助関数を追加。
+* Dict::keys、Dict::pairs に :string スイッチを追加。このスイッチを指定することにより、キー値を文字列型で返すことが可能。
+* 次の関数を追加： Integer::nextprime、Integer::sqrt、Integer::neg、Integer::abs、Real::neg、Real::abs
+* refコマンドを追加。
 * C言語風 for シンタックスを追加。
 * Real の文字列表記方法を変更。
 * tryコマンドの本体ブロック中でbreakした際に、tryコマンドの戻り値をCTRL_BREAKとするように修正。
