@@ -2,74 +2,7 @@
 
 ***
 
-0.8.0 からの変更点を示します。
-
-## 0.8.1 (2015/12/30)
-* lib/Pipe.prfm: INFILE, OUTFILE, CO-MODE をグローバル変数化。
-* lib/Pipe.prfm: 未定義変数を参照するバグを修正。
-* lib/exec.prfm, lib/pipe.exec: グローバル変数の参照方法を変更(true?/false?)。
-* lib/interp.prfm: INTERACTIVE モードを設定するように変更。
-* interp.c: -c "command" によりコマンドを実行できるように変更。また、バッチモードのときは result を表示しないように変更。
-* setup.toy を読むところを setup.prfm を読むように修正。
-
-## 0.8.1_p1 (2015/12/31)
-* lib/pipe.prfm, lib/Pipe.prfm: 最後のブロックが終了しても pipe が終了しないバグを修正。
-
-## 0.8.1_p2 (2016/1/7)
-* ドキュメントの修正。
-* setup.prfm, lib/util.prfm: unknown, load-func, load-class のバグ修正。
-
-## 0.8.1_p3 (2016/1/14)
-* lib/Pipe.prfm -> lib/PipeWrapper.prfm, lib/pipe.prfm: Pipe.prfm のクラス名、ファイル名を PipeWrapper.prfm に変更
-
-## 0.8.1_p4 (2016/2/2)
-* perfumesh -c のパラメータ数が1以外のときのエラー処理を追加。
-* lib/tarai-slow.prfm を最適化。
-* misc/ にその他のファイルを整理。
-
-## 0.9.0 (2016/2/15)
-* String::clean - 文字列データの前後の空白とスペース以外の空白文字を除去する。
-* String::upper - アルファベットを大文字に。
-* String::lower - アルファベットを小文字に。
-* lib/http-get.prfm - シンプルなhttpアクセス関数。
-
-## 0.9.1 (2016/3/2)
-* lib/exec.prfm - 外部プロセスが実行できないときは終了コードとして255を返却するようにした。
-* lib/http-get.prfm - リクエストURLを変更した。
-* lib/lsort.prfm - 副作用を無くした。
-
-## 0.9.2 (2016/3/12)
-* time コマンドに count: オプションを追加。最小時間、最大時間、合計時間、平均時間を表示するようにした。
-* if コマンドに新しい書式: if cond then-block else-block のキーワードパラメータを使用しない形式を導入した。
-* loop コマンドに新しい書式: loop do: block 形式を導入した。
-* tag? コマンド、tag ユーティリティを導入した。
-* その他サンプルコード(lib/fib\*.prfm、lib/tarai\*.prfm) の修正を行った。
-
-## 1.0.0 (2017/03/21)
-* 文字列の内部コードを Unicode(UTF-32) に変更。エンコーディングとしては、UTF-8、EUC-JP、Shift-JIS および RAW を用意。エンコーダーはFileクラスに実装。
-* File クラスに encoding プロパティを追加。
-* String::uexport (内部文字コードを Unicode 文字コードとしてエクスポート)、String::uimport! (Unicode 文字コードを文字列にインポート) を追加。
-* File::set-encoding、File::set-input-encoding、File::set-output-encoding を追加。
-* 広域変数に DEFAULT_FILE_ENCODING(File オブジェクトに設定されるエンコーディングの既定値)、DEFAULT_SCRIPT_ENCODING(スクリプト読み込み時に使用されるエンコーディングの既定値)を追加。
-* パーサーのバグ修正。
-
-## 1.1.0 (2018/05/15)
-* TCP/IP に関する次のコマンドを追加： accept、close、select、socket-server
-* connectコマンドに、次のオプションを追加： bind-address:、bind-port:
-* host-address-string 補助関数を追加。
-* Dict::keys、Dict::pairs に :string スイッチを追加。このスイッチを指定することにより、キー値を文字列型で返すことが可能。
-* 次の関数を追加： Integer::nextprime、Integer::sqrt、Integer::neg、Integer::abs、Real::neg、Real::abs
-* refコマンドを追加。
-* C言語風 for シンタックスを追加。
-* Real の文字列表記方法を変更。
-* tryコマンドの本体ブロック中でbreakした際に、tryコマンドの戻り値をCTRL_BREAKとするように修正。
-* condコマンド内でcontinueを使用した際のバグを修正。
-
-## 1.1.1 (2018/5/17)
-* マニュアルを最新化。
-* Integer::sqrt、Real::sqrt に負数を指定した際のバグを修正。
-
-## 1.2.0 (2018/12/23)
+## 1.2.0 (2018/12/23 Kashiyuka 30th birthday)
 * fileコマンドに以下のサブコマンドを追加。
     * stat ... ファイルのステータスを取得。
     * rm ... ファイルを削除。
@@ -99,3 +32,69 @@
 * ユーティリティスクリプトをクラスごとに整理(util.prfm)。
 * ゼロ除算のバグ修正。
 * ワイド文字の判定バグを修正(String::sub, String::split バグの修正)。
+
+## 1.1.1 (2018/5/17)
+* マニュアルを最新化。
+* Integer::sqrt、Real::sqrt に負数を指定した際のバグを修正。
+
+## 1.1.0 (2018/05/15)
+* TCP/IP に関する次のコマンドを追加： accept、close、select、socket-server
+* connectコマンドに、次のオプションを追加： bind-address:、bind-port:
+* host-address-string 補助関数を追加。
+* Dict::keys、Dict::pairs に :string スイッチを追加。このスイッチを指定することにより、キー値を文字列型で返すことが可能。
+* 次の関数を追加： Integer::nextprime、Integer::sqrt、Integer::neg、Integer::abs、Real::neg、Real::abs
+* refコマンドを追加。
+* C言語風 for シンタックスを追加。
+* Real の文字列表記方法を変更。
+* tryコマンドの本体ブロック中でbreakした際に、tryコマンドの戻り値をCTRL_BREAKとするように修正。
+* condコマンド内でcontinueを使用した際のバグを修正。
+
+## 1.0.0 (2017/03/21)
+* 文字列の内部コードを Unicode(UTF-32) に変更。エンコーディングとしては、UTF-8、EUC-JP、Shift-JIS および RAW を用意。エンコーダーはFileクラスに実装。
+* File クラスに encoding プロパティを追加。
+* String::uexport (内部文字コードを Unicode 文字コードとしてエクスポート)、String::uimport! (Unicode 文字コードを文字列にインポート) を追加。
+* File::set-encoding、File::set-input-encoding、File::set-output-encoding を追加。
+* 広域変数に DEFAULT_FILE_ENCODING(File オブジェクトに設定されるエンコーディングの既定値)、DEFAULT_SCRIPT_ENCODING(スクリプト読み込み時に使用されるエンコーディングの既定値)を追加。
+* パーサーのバグ修正。
+
+## 0.9.2 (2016/3/12)
+* time コマンドに count: オプションを追加。最小時間、最大時間、合計時間、平均時間を表示するようにした。
+* if コマンドに新しい書式: if cond then-block else-block のキーワードパラメータを使用しない形式を導入した。
+* loop コマンドに新しい書式: loop do: block 形式を導入した。
+* tag? コマンド、tag ユーティリティを導入した。
+* その他サンプルコード(lib/fib\*.prfm、lib/tarai\*.prfm) の修正を行った。
+
+## 0.9.1 (2016/3/2)
+* lib/exec.prfm - 外部プロセスが実行できないときは終了コードとして255を返却するようにした。
+* lib/http-get.prfm - リクエストURLを変更した。
+* lib/lsort.prfm - 副作用を無くした。
+
+## 0.9.0 (2016/2/15)
+* String::clean - 文字列データの前後の空白とスペース以外の空白文字を除去する。
+* String::upper - アルファベットを大文字に。
+* String::lower - アルファベットを小文字に。
+* lib/http-get.prfm - シンプルなhttpアクセス関数。
+
+## 0.8.1_p4 (2016/2/2)
+* perfumesh -c のパラメータ数が1以外のときのエラー処理を追加。
+* lib/tarai-slow.prfm を最適化。
+* misc/ にその他のファイルを整理。
+
+## 0.8.1_p3 (2016/1/14)
+* lib/Pipe.prfm -> lib/PipeWrapper.prfm, lib/pipe.prfm: Pipe.prfm のクラス名、ファイル名を PipeWrapper.prfm に変更
+
+## 0.8.1_p2 (2016/1/7)
+* ドキュメントの修正。
+* setup.prfm, lib/util.prfm: unknown, load-func, load-class のバグ修正。
+
+## 0.8.1_p1 (2015/12/31)
+* lib/pipe.prfm, lib/Pipe.prfm: 最後のブロックが終了しても pipe が終了しないバグを修正。
+
+## 0.8.1 (2015/12/30)
+* lib/Pipe.prfm: INFILE, OUTFILE, CO-MODE をグローバル変数化。
+* lib/Pipe.prfm: 未定義変数を参照するバグを修正。
+* lib/exec.prfm, lib/pipe.exec: グローバル変数の参照方法を変更(true?/false?)。
+* lib/interp.prfm: INTERACTIVE モードを設定するように変更。
+* interp.c: -c "command" によりコマンドを実行できるように変更。また、バッチモードのときは result を表示しないように変更。
+* setup.toy を読むところを setup.prfm を読むように修正。
+
