@@ -3,12 +3,14 @@
 日本の某テクノポップユニットが好きすぎて、プログラミング言語の名前に彼女達のユニット名を付けてしまいました。
 
 ## 最新版
-最新版は 1.1.1 (PRFM_20180517) です。   
- [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20180517)
+最新版は 1.2.0 (PRFM_20181223_K30) です。   
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20181223_K30)
  / [[ReleaseNote]]
- / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20180517.zip)
+ / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20181223_K30.zip)
 
 ## Announce
+* 2018/12/23 バージョン1.2.0リリース
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20181223_K30) / [[ReleaseNote]]
 * 2018/5/17 バージョン1.1.1リリース
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20180517) / [[ReleaseNote]]
 * 2017/3/21 Perfume インディーズデビュー OMAJINAI★ペロリリリース 15周年記念バージョンリリース!!
