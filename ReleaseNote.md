@@ -98,12 +98,9 @@
 * interp.c: -c "command" によりコマンドを実行できるように変更。また、バッチモードのときは result を表示しないように変更。
 * setup.toy を読むところを setup.prfm を読むように修正。
 
-##
-* [[RelNote20160215]]
-##
-* [[RelNote20151223]]
-##
+## 0.7.0 (2015/09/20 NOCCHi 28th birthday)
 * [[RelNote20150920]]
+
 ##
 * [[RelNote20150809]]
 ##
