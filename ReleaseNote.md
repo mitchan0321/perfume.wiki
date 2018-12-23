@@ -101,9 +101,11 @@
 ## 0.7.0 (2015/09/20 NOCCHi 28th birthday)
 * [[RelNote20150920]]
 
-##
+## 0.6.0 (2015/08/09)
 * [[RelNote20150809]]
-##
+
+## 0.5.0 (20150215 A-chan 27th birthday)
 * [[RelNote20150215]]
-##
+
+## 0.4.0 (20141223 Kashiyuka 27th birthday)
 * [[RelNote20141223]]
