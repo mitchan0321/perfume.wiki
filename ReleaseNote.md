@@ -69,7 +69,7 @@
 * lib/http-get.prfm - リクエストURLを変更した。
 * lib/lsort.prfm - 副作用を無くした。
 
-## 0.9.0 (2016/2/15 A-chan 27th birthday)
+## 0.9.0 (2016/2/15 A-chan 28th birthday)
 * String::clean - 文字列データの前後の空白とスペース以外の空白文字を除去する。
 * String::upper - アルファベットを大文字に。
 * String::lower - アルファベットを小文字に。
@@ -98,7 +98,7 @@
 * interp.c: -c "command" によりコマンドを実行できるように変更。また、バッチモードのときは result を表示しないように変更。
 * setup.toy を読むところを setup.prfm を読むように修正。
 
-* RelNote20151223 (2015/09/20 Kashiyuka 27th birthday)
+* RelNote20151223 (2015/09/20 Kashiyuka 28th birthday)
 * [[RelNote20151223]]
 
 ## 0.7.0 (2015/09/20 NOCCHi 28th birthday)
@@ -107,8 +107,8 @@
 ## 0.6.0 (2015/08/09)
 * [[RelNote20150809]]
 
-## 0.5.0 (20150215 A-chan 26th birthday)
+## 0.5.0 (20150215 A-chan 27th birthday)
 * [[RelNote20150215]]
 
-## 0.4.0 (20141223 Kashiyuka 276h birthday)
+## 0.4.0 (20141223 Kashiyuka 27th birthday)
 * [[RelNote20141223]]
