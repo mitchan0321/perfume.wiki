@@ -9,7 +9,7 @@
  / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20181223_K30.zip)
 
 ## Announce
-* 2018/12/23 バージョン1.2.0リリース
+* 2018/12/23 かしゆか誕生日バージョンバージョン(1.2.0 tag: PRFM_20181223_K30) リリース!!
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20181223_K30) / [[ReleaseNote]]
 * 2018/5/17 バージョン1.1.1リリース
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20180517) / [[ReleaseNote]]
