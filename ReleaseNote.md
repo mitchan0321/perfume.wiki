@@ -1,6 +1,11 @@
 [[Home]]
 
 ***
+## 1.2.4 (2019/05/27)
+* 文の先頭がプリミティブであった場合にソース中の即値が変更される可能性があるバグを修正。
+* 標準入出力を行うコマンドのテンプレート関数である standard-io-command-templ を追加。
+* 以下のコマンドについて、standard-io-command-templ を使うように変更。
+    * awk, cat, grep, head, ncat, wc
 ## 1.2.3 (2019/04/01)
 * 関数呼び出し時の実引数について、プリミティブ型(Integer, String)については、call-by-value となるように変更。
 * 同様に、set, Dict::set, Vector::set についても call-by-value となる。
