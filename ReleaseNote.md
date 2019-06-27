@@ -6,7 +6,7 @@
 * case コマンドのシンタックスを変更:
     * (元) case val val1 {body1} val2 {body2} .... * {default-body}
     * (新) case val val1 {body1} val2 {body2} .... default: {default-body}
-    * このように、default を指定する方法を default: キーワード引数を使用するようになった。
+    * このように、default を指定する方法が default: キーワード引数 defaults: で指定するようになった。
     * ※ 1.2.6 以前のバージョンとは非互換になります。
 ## 1.2.5 (2019/06/17)
 * pipe の各ブロックに適用するローカルスタックが間違っていたバグを修正。
