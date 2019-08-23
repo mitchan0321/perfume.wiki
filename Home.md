@@ -3,12 +3,14 @@
 日本の某テクノポップユニットが好きすぎて、プログラミング言語の名前に彼女達のユニット名を付けてしまいました。
 
 ## 最新版
-最新版は 1.2.6 (PRFM_20190625) です。   
- [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20190625)
+最新版は 1.2.7 (PRFM_20190823) です。   
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20190823)
  / [[ReleaseNote]]
- / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20190625.zip)
+ / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20190823.zip)
 
 ## Announce
+* 2019/08/23 バージョン 1.2.7 リリース (tag: PRFM_20190823)
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20190823) / [[ReleaseNote]]
 * 2019/06/25 バージョン 1.2.6 リリース (tag: PRFM_20190625)
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20190625) / [[ReleaseNote]]
 * 2019/06/17 バージョン 1.2.5 リリース (tag: PRFM_20190617)
