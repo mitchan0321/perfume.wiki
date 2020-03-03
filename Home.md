@@ -10,7 +10,7 @@
 
 ## Announce
 * 2020/02/21 バージョン 1.3.0 リリース (tag: PRFM_20200221)
- [Source](https://github.com/mitchan0321/perfume/tree/PRFM_200221) / [[ReleaseNote]]
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20200221) / [[ReleaseNote]]
 * 2019/10/16 バージョン 1.2.8 リリース (tag: PRFM_20191016)
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20191016) / [[ReleaseNote]]
 * 2019/08/23 バージョン 1.2.7 リリース (tag: PRFM_20190823)
