@@ -41,9 +41,9 @@
 ## 1.2.5 (2019/06/17)
 * pipe の各ブロックに適用するローカルスタックが間違っていたバグを修正。
 * pipe コマンドで利用できる補助関数を作成:
-    * List::@>{block} ... リストの要素を標準出力へ出力し、pipe の次のブロックへ渡す。block は省略可能。
-    * \>@>{block} ... パイプから1行読み込み block で処理した結果を pipe の次のブロックへ渡す。
-    * \>@{block} ... パイプから1行読み込み block で処理する。最後の block の結果が次の pipe へ渡される。
+    * List::@&gt;{block} ... リストの要素を標準出力へ出力し、pipe の次のブロックへ渡す。block は省略可能。
+    * &gt;@&gt;{block} ... パイプから1行読み込み block で処理した結果を pipe の次のブロックへ渡す。
+    * &gt;@{block} ... パイプから1行読み込み block で処理する。最後の block の結果が次の pipe へ渡される。
     * いずれも上記 block の中では $_ により入力値が参照できる。
 * Integer::++ および Integer::-- の引数においても、可能であれば自動で型変換を行うように修正。
 ## 1.2.4 (2019/05/27)
@@ -83,7 +83,7 @@
 * strftime、strptime 時刻を文字列に、文字列から時刻に変換するコマンド。
 * time-of-day コマンドの追加。現在時刻を返す。
 * Real::inf?、Real::nan? 実数型が無限大か、未定義値かを判定するメソッド。
-* Block::>>> 標準出力をファイルへ追加出力する。
+* Block::&gt;&gt;&gt; 標準出力をファイルへ追加出力する。
 * Block::&lt;&lt;&lt; 文字列を標準入力とする（ヒアドキュメント）。
 * String::expand 文字列中の変数を展開する。
 * awk コマンド: awkと似たファイルの処理。
@@ -150,7 +150,7 @@
 * misc/ にその他のファイルを整理。
 
 ## 0.8.1_p3 (2016/1/14)
-* lib/Pipe.prfm -> lib/PipeWrapper.prfm, lib/pipe.prfm: Pipe.prfm のクラス名、ファイル名を PipeWrapper.prfm に変更
+* lib/Pipe.prfm -&gt; lib/PipeWrapper.prfm, lib/pipe.prfm: Pipe.prfm のクラス名、ファイル名を PipeWrapper.prfm に変更
 
 ## 0.8.1_p2 (2016/1/7)
 * ドキュメントの修正。
