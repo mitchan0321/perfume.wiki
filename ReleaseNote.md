@@ -32,7 +32,7 @@
 ## 1.2.7 (2019/08/23)
 * spawnコマンドを追加した。外部コマンドを起動し、終了ステータスを返す。fork-execコマンドとは異なり、同期実行となる。また、標準入出力については、インタプリタのものが継承される。
 ## 1.2.6 (2019/06/25)
-* ネイティブコマンドおよびネイティブメソッドに description として argspec を記述した。これは、新設の argspec コマンドにより取得可能である。また、ネイティブコマンドの文字列も変更となり、<NATIVE> → (argspec) <NATIVE> となった。
+* ネイティブコマンドおよびネイティブメソッドに description として argspec を記述した。これは、新設の argspec コマンドにより取得可能である。また、ネイティブコマンドの文字列も変更となり、&lt;NATIVE&gt; → (argspec) &lt;NATIVE&gt; となった。
 * case コマンドのシンタックスを変更:
     * (元) case val val1 {body1} val2 {body2} .... * {default-body}
     * (新) case val val1 {body1} val2 {body2} .... default: {default-body}
@@ -69,7 +69,7 @@
     * fork-exec
     * File::open
 * コルーチンの初期スタックをコルーチンブロックのクロージャスタックとなるように変更した。
-* 文字列整数変換メソッドである String::>> , String::<< を追加。
+* 文字列整数変換メソッドである String::&gt;&gt; , String::&lt;&lt; を追加。
 * file stat のシステムコール呼び出しを lstat(2) に変更したため、シンボリックリンクエントリーを正しく取得できるようになった。
 ## 1.2.0 (2018/12/23 Kashiyuka 30th birthday)
 * fileコマンドに以下のサブコマンドを追加。
@@ -84,7 +84,7 @@
 * time-of-day コマンドの追加。現在時刻を返す。
 * Real::inf?、Real::nan? 実数型が無限大か、未定義値かを判定するメソッド。
 * Block::>>> 標準出力をファイルへ追加出力する。
-* Block::<<< 文字列を標準入力とする（ヒアドキュメント）。
+* Block::&lt;&lt;&lt; 文字列を標準入力とする（ヒアドキュメント）。
 * String::expand 文字列中の変数を展開する。
 * awk コマンド: awkと似たファイルの処理。
 * pipe コマンドに :append オプションを追加。
