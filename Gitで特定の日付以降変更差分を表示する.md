@@ -1,1 +1,5 @@
- git diff HEAD "HEAD@{2020-10-27}"
+[[Home]]
+
+***
+ 
+git diff HEAD "HEAD@{2020-10-27}"
