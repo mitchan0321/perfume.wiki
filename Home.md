@@ -66,6 +66,7 @@
  / [ReleaseNote](https://github.com/mitchan0321/perfume/wiki/RelNote20141223)
 
 ## Document
+* [[pmacsエディタ]]
 * [PDF manual](https://github.com/mitchan0321/perfume/raw/master/doc/manual.pdf)
 * [[サンプル]]
 * [[pipeの解説]]
