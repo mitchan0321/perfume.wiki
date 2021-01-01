@@ -11,7 +11,7 @@
 1.5.0 リリースよりPerfumeで書かれたテキストエディタである[[pmacsエディタ]]を同梱しています。
 また、簡単に導入できるようバイナリパッケージを用意しました。
 こちらのリンクよりダウンロード可能です。
-[Download](https://github.com/mitchan0321/perfume/releases/tag/1.5.0)
+[Download](https://github.com/mitchan0321/perfume/releases)
 
 ## Announce
 * 2020/12/09 かしゆか誕生日記念！！ バージョン 1.5.0 リリース！！ (tag: PRFM_20201223_K32)
