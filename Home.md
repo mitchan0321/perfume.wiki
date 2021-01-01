@@ -8,7 +8,7 @@
  / [[ReleaseNote]]
  / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20201223_K32.zip)
 
-1.5.0 リリースよりPerfumeで書かれたテキストエディタPmacsを同梱しています。
+1.5.0 リリースよりPerfumeで書かれたテキストエディタである[[pmacsエディタ]]を同梱しています。
 また、簡単に導入できるようバイナリパッケージを用意しました。
 こちらのリンクよりダウンロード可能です。
 [Download](https://github.com/mitchan0321/perfume/releases/tag/1.5.0)
