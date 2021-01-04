@@ -1,8 +1,24 @@
 [[Home]]
 
 ***
+## 1.5.1 (2021/01/04)
+* Pmacs 更新
+    * 以下のキーバインドを追加:
+        * Shift+F2(F14) -> split-vertical-window-3
+        * Contrl+F2(F26) -> split-vertical-window-3
+        * Shift+F3(F15) -> split-horizontal-window-3
+        * Contrl+F3(F27) -> split-horizontal-window-3
+    * 以下のキーマップを新規作成:
+        * KEY_F73 -- KEY_F96
+        * kIC6, kIC7, KIC8, kDC6, kDC7, kDC8, kHOM6, kHOM7, kHOM8, kEND6, kEND7, kEND8,
+        * kPRV6, kPRV7, kPRV8, kNXT6, kNXT7, kNXT8, kDN8, kUP8, kRIT8, kLFT8
+    * *Scratch* バッファでコマンドを実行(CTRL_J)した際、コマンド行を mark するようにした。
+    * 以下のエディタコマンドを新規作成:
+        * roll-current-window-backward, next-page-anothor-window, previous-page-anothor-window, goto, cd,
+        * previous-smooth-scroll-down-anothor-window, previous-smooth-scroll-up-anothor-window,
+        * delete-word, delete-to-end-of-line.
+    * grep-next/grep-previous において、*Grep* バッファの1行目の CWD: 行があれば、カレントディレクトリを設定するようになった。
 ## 1.5.0 (2020/12/23 かしゆか誕生日バージョン)
-* 
 * set-itimer 周りのシグナルスタック取り扱いに関するバグを修正。
 * シグナルによる割込みを禁止するatomicコマンドを追加。
 * perfumesh インタプリタで -D PREFIX オプションによるシステムディレクトリを指定可能にした。
