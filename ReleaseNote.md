@@ -16,7 +16,8 @@
     * 以下のエディタコマンドを新規作成:
         * roll-current-window-backward, next-page-anothor-window, previous-page-anothor-window, goto, cd,
         * previous-smooth-scroll-down-anothor-window, previous-smooth-scroll-up-anothor-window,
-        * delete-word, delete-to-end-of-line.
+        * delete-word, delete-to-end-of-line,
+        * grep, grep-next, grep-previous.
     * grep-next/grep-previous において、*Grep* バッファの1行目の CWD: 行があれば、カレントディレクトリを設定するようになった。
 ## 1.5.0 (2020/12/23 かしゆか誕生日バージョン)
 * set-itimer 周りのシグナルスタック取り扱いに関するバグを修正。
