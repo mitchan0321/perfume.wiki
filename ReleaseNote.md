@@ -5,9 +5,9 @@
 * Pmacs 更新
     * 以下のキーバインドを追加:
         * Shift+F2(F14) -> split-vertical-window-3
-        * Contrl+F2(F26) -> split-vertical-window-3
+        * Contrl+F2(F26) -> split-vertical-window-4
         * Shift+F3(F15) -> split-horizontal-window-3
-        * Contrl+F3(F27) -> split-horizontal-window-3
+        * Contrl+F3(F27) -> split-horizontal-window-4
     * 以下のキーマップを新規作成:
         * KEY_F73 -- KEY_F96
         * kIC6, kIC7, KIC8, kDC6, kDC7, kDC8, kHOM6, kHOM7, kHOM8, kEND6, kEND7, kEND8,
