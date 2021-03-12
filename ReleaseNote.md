@@ -1,6 +1,41 @@
 [[Home]]
 
 ***
+## 1.5.2 (2021/03/12)
+* Pmacs 更新
+    * 次/前の検索結果へ移動する search-next, search-previous
+    * 前に行を追加する insert-newline
+    * バッファのプロテクトを変更する set-protect, set-noprotect
+    * PWiki ハイパードキュメントシステムの追加：
+        * PWiki モードの追加
+        * 次の/前のPWikiリンクへ移動 pwiki-next-link, pwiki-previous-link
+        * PWiki リンクを開く pwiki-click-link
+        * 前のPWikiドキュメントに戻る pwiki-link-back
+    * ステータス行にバッファのプロテクトモード表示
+    * インタプリタで長い行をスプリットする変数 INTERP_LIMIT_LEN と set-line-limit
+    * UNIX man を表示するシステム：
+        * Man モードの追加
+        * manを表示するコマンド man
+        * See also 形式のリンクを表示する man-click-link
+        * 次の/前の See alsoリンクへ移動する man-next-link, man-previous-link
+        * 前の man ドキュメントへ戻る man-link-back
+    * make をバッファ内で起動する compile コマンド
+    * プロテクトバッファではASCII文字もエディタコマンドにバインド可能に
+    * 上下矢印キーなどでカーソルの移動が加速する
+    * smart-indent や replace-* など行単位で置換を行うための undo/redo インターフェース
+    * help コマンドによりドキュメント表示（ドキュメントは作成途中）
+    * ファイルをプロテクトモードでオープンする view-file
+    * サブプロセスとしてシェルやgitを起動する shell, git-*
+    * バッファにファイルを挿入する read-file
+    * インクリメンタルサーチが Ctrl+F(前方向)、Ctrl+R(後方向) で検索可能に
+    * 起動時のロゴ表示変更
+* Perfume 更新
+    * file mkdir のメッセージ修正
+    * man ユーティリティコマンドの追加
+    * strerror がUTF-8エンコードされた文字列を返すことがあるため、これに対応
+    * manテキストを適切に編集する curs-col
+    * curs-keyin で連続したキーリピートを検出可能に
+    * RQuote も行末の '\' で改行表現可能に
 ## 1.5.1 (2021/01/04)
 * Pmacs 更新
     * 以下のキーバインドを追加:
