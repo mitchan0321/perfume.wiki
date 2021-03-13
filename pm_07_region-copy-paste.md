@@ -1,4 +1,5 @@
 # リージョンとコピーペースト
+![pmacs-region](https://user-images.githubusercontent.com/1834931/111018599-1eb3da80-83fd-11eb-80d8-d9bea27dd053.PNG)
 
 ここでは、バッファのコピー、カット、ペースの方法を説明します。
 
