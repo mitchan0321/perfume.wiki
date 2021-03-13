@@ -1,4 +1,5 @@
 # サーチ
+![pmacs-search](https://user-images.githubusercontent.com/1834931/111018337-9b45b980-83fb-11eb-8695-1baef81d4d2e.PNG)
 
 Pmacsでのバッファ内文字列検索の方法を説明します。
 
