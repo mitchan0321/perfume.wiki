@@ -1,7 +1,7 @@
 # エディタ画面の構成
 ![pmacs-window](https://user-images.githubusercontent.com/1834931/111018720-d812b000-83fd-11eb-974b-e9fb95af7940.PNG)
 
-ここで一度Pmacsの画面と内部の構成について説明します。
+ここで一度Pmacsの画面の構成について説明します。
 
 ## スクリーン 
 エディタが起動した際に占有している端末の画面全体を指します。
