@@ -5,7 +5,7 @@
 pmacsエディタとは、プログラミング言語Perfumeにより書かれたテキストエディタです。
 ![pmacs-screen](https://user-images.githubusercontent.com/1834931/111014901-63ce1180-83e9-11eb-97f1-5c394d2e5fec.PNG)
 
-## 目次
+# 目次
 
  1. 起動・終了方法  [[01_how-to-play]]
  2. カーソルの移動の方法  [[02_cursor-move]]
