@@ -1,4 +1,5 @@
 # ファイルのオープン
+![pmacs-open](https://user-images.githubusercontent.com/1834931/111018476-4fdfdb00-83fc-11eb-8ac2-37d73f6c4c9d.PNG)
 
 ここでは、編集したいファイルをオープンする方法を説明します。
 
