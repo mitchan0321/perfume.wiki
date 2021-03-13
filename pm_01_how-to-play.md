@@ -1,4 +1,5 @@
 # 起動・終了方法
+![pmacs-start](https://user-images.githubusercontent.com/1834931/111018505-80277980-83fc-11eb-98cf-278f009bd1bc.PNG)
 
 ## Pmacsの起動
 
