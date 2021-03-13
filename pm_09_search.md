@@ -1,4 +1,5 @@
 # サーチ
+https://github.com/mitchan0321/perfume/issues/2#issuecomment-797860985
 
 Pmacsでのバッファ内文字列検索の方法を説明します。
 
