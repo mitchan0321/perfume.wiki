@@ -7,7 +7,7 @@ pmacsエディタとは、プログラミング言語Perfumeにより書かれ�
 
 # 目次
 
- 1. 起動・終了方法  [[01_how-to-play]]
+ 1. [[起動・終了方法|01_how-to-play]]
  2. カーソルの移動の方法  [[02_cursor-move]]
  3. エディタ画面の構成  [[03_editor-screen]]
  4. ファイルのオープン  [[04_open-file]]
