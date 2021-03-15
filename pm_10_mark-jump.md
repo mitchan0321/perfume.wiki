@@ -11,13 +11,13 @@ Pmacsではマークコマンドとマークへのジャンプコマンドが定
 
 マークするためのまた別の方法は、以下のコマンドを実行することです。
 
-    [[search-forward]]  (検索後エンターキーにて検索を終了していることが条件)
-    [[search-backward]] (検索後エンターキーにて検索を終了していることが条件)
-    [[search-next]]
-    [[search-previous]]
-    [[eval-region]]
-    [[select-region-all]]
-    [[goto]]
+* [[search-forward]]  (検索後エンターキーにて検索を終了していることが条件)
+* [[search-backward]] (検索後エンターキーにて検索を終了していることが条件)
+* [[search-next]]
+* [[search-previous]]
+* [[eval-region]]
+* [[select-region-all]]
+* [[goto]]
 
 これらのコマンドが実行された結果、自動的にこれらのコマンドが実行される前の状態がマークされます。
 これにより、例えばサーチを行い目的の場所へ飛んだ状態からサーチを行う前の状態に戻ることができます。
