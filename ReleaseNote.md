@@ -1,6 +1,25 @@
 [[Home]]
 
 ***
+## 1.5.3 (2021/04/09)
+* Perfume 更新
+    * \+\r のパース処理を修正。 
+* Pmacs 更新
+    * goto コマンドで mark を実行するようになった。
+    * grep コマンドでリージョンを検索文字列の初期値として表示するようになった。
+    * Buffer List がバッファの使用によるタイムスタンプでソートするようになった。
+    * refresh-screen がスクリーン全体を再構成するようになった。
+    * Java モードを追加した。
+    * Ctrl+F12 によるソースコードのリージョン選択で、カーソル位置がパラグラフ内の任意の位置で可能になった。
+    * バッファがプロテクモードのとき、ステータス行の色を変更できるようにした。
+    * 新規エディタコマンド:
+        * cursor-up-with-region リージョン選択開始と同時にカーソルを上に移動(Shift+Ctrl+UP)
+        * cursor-down-with-region リージョン選択開始と同時にカーソルを下に移動(Shift+Ctrl+DOWN)
+        * cursor-right-with-region リージョン選択開始と同時にカーソルを右に移動(Shift+Ctrl+RIGHT)
+        * cursor-left-with-region リージョン選択開始と同時にカーソルを左に移動(Shift+Ctrl+LEFT)
+    * テーマ LIGHT のカラーを変更した。
+    * バグ修正:
+        * execute-editor-command, trace-editor-command のコマンド名補完を修正した。
 ## 1.5.2 (2021/03/12)
 * Pmacs 更新
     * 次/前の検索結果へ移動する search-next, search-previous
