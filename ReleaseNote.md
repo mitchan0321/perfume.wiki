@@ -6,7 +6,14 @@
     * 広域変数に、Perfumeをビルドした日付を格納するBUILD変数を追加した。
     * sysinfo, pinterp ユーティリティにてBUILD変数を表示するようになった。
 * Pmacs 更新
-    * 
+    * ALT+英数記号キー のキーマップを追加。以下のキーシンボルが返却される。詳細は pmacs.keymap ファイルを参照。
+        * ALT＋"a" → シンボル ALT_a
+        * ALT＋"A" → シンボル ALT_A
+        * ALT＋"!" → シンボル ALT_exclamation
+        * ...
+    * エディタコマンドの追加。
+        * show-keycode ... 入力された生のキーコード、(もしあれば)キーマップ、バインドコマンドを表示する。
+        * next-buffer-another-window, previous-buffer-another-window ... 画面分割されているときに、他のウィンドウのバッファを切り替える。
 ## 1.5.6 (2021/06/19)
 * Perfume 更新
     * String::=~ に :text オプションを追加。このオプションを指定することにより、正規表現ではなく、指定したテキストそのままでマッチさせることができるようになった。
