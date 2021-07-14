@@ -9,12 +9,12 @@ F11 replace-buffer とすることで、バッファ全体の文字列置換を�
 コマンドを実行すると、ミニウィンドウにプロンプトが現れますので、そこに置換したい文字列                                       
 (正規表現)を入力します。                                                                                                     
                                                                                                                              
-    Replace string: foo                                                                                                      
-                                                                                                                             
+    Replace string: foo
+
 次に、置換後の文字列を入力します。                                                                                           
                                                                                                                              
-    Replace string [foo] to: bar                                                                                             
-                                                                                                                             
+    Replace string [foo] to: bar
+
 バッファ内の "foo" という文字列が、すべて "bar" に置換されます。                                                             
                                                                                                                              
                                                                                                                              
@@ -25,10 +25,10 @@ F11 replace-buffer とすることで、バッファ全体の文字列置換を�
 コマンドを実行すると、ミニウィンドウにプロンプトが現れますので、そこに置換したい文字列                                       
 (正規表現)を入力します。                                                                                                     
                                                                                                                              
-    Region replace string: foo                                                                                               
-                                                                                                                             
+    Region replace string: foo
+
 次に、置換後の文字列を入力します。                                                                                           
                                                                                                                              
-    Region replace string [foo] to: bar                                                                                      
-                                                                                                                             
+    Region replace string [foo] to: bar
+
 リージョン内の "foo" という文字列が、すべて "bar" に置換されます。                                                           
