@@ -17,6 +17,7 @@
 ファイルサフィックスが java              |Java           |Mode-Java.key
 ファイルサフィックスが pwiki             |PWiki          |Mode-PWiki.key
 バッファタイプが ScratchBuffer          |Interp          |Mode-Interp.key
+バッファタイプが DiredBuffer            |Dired           |Mode-Dired.key
 バッファ名が *Buffer List*              |BList           |Mode-BufferList.key
 バッファ名が *Grep*                     |Grep            |Mode-Grep.key
 バッファ名が `^\*Man.*\*$` にマッチ      |Man             |Mode-Man.key
