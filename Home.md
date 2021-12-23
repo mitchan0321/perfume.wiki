@@ -4,9 +4,9 @@
 
 ## 最新版
 最新版は 1.5.11 (PRFM_20211223_K33) です。   
- [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20211223)
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20211223_K33)
  / [[ReleaseNote]]
- / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20211223.zip)
+ / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20211223_K33.zip)
 
 1.5.0 リリースよりPerfumeで書かれたテキストエディタである[[pmacsエディタ]]を同梱しています。
 また、簡単に導入できるようバイナリパッケージを用意しました。
