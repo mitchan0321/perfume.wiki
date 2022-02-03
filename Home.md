@@ -66,11 +66,11 @@
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20190215_A30) / [[ReleaseNote]]
 * 2018/12/23 かしゆか誕生日バージョンバージョン(1.2.0 tag: PRFM_20181223_K30) リリース!!
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20181223_K30) / [[ReleaseNote]]
-* 2018/5/17 バージョン1.1.1リリース (tag: PRFM_20180517)
+* 2018/05/17 バージョン 1.1.1リリース (tag: PRFM_20180517)
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20180517) / [[ReleaseNote]]
-* 2017/3/21 Perfume インディーズデビュー OMAJINAI★ペロリリリース 15周年記念バージョン(1.0.0 tag: PRFM_20170321_OMAPERO15) リリース!!
+* 2017/03/21 Perfume インディーズデビュー OMAJINAI★ペロリリリース 15周年記念バージョン(1.0.0 tag: PRFM_20170321_OMAPERO15) リリース!!
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20170321_OMAPERO15) / [[ReleaseNote]]
-* 2016/2/15 あ～ちゃん誕生日バージョン(0.9.0 tag: PRFM_20160215_A27) リリース!!
+* 2016/02/15 あ～ちゃん誕生日バージョン(0.9.0 tag: PRFM_20160215_A27) リリース!!
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20160215_A27)
  / [ReleaseNote](https://github.com/mitchan0321/perfume/wiki/RelNote20160215)
 * 2015/12/23 かしゆか誕生日バージョン(0.8.0 tag: PRFM_20151223_K27) リリース!!    
