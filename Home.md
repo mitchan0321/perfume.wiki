@@ -14,7 +14,7 @@
 [Download](https://github.com/mitchan0321/perfume/releases)
 
 ## Announce
-* 2022/02/03 バージョン 1.5.12 リリース！！ (tag: PRFM_20220203)
+* 2022/02/03 バージョン 1.5.12 リリース (tag: PRFM_20220203)
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20220203) / [[ReleaseNote]]
 * 2021/12/23 かしゆか誕生日記念！！ バージョン 1.5.11 リリース！！ (tag: PRFM_20211223_K33)
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20211223_K33) / [[ReleaseNote]]
