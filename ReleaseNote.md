@@ -1,6 +1,17 @@
 [[Home]]
 
 ***
+## 1.5.12 (2022/02/03)
+* Perfume更新
+    * プリミティブ型のラッパークラスを生成する部分を若干高速化した。
+* pmacs 更新
+    * curs-keyin の引数にカーソルブリンクの速度パラメータを追加した。
+    * カーソルブリンクの速度を設定する変数 BLINK_FACT を追加した。
+    * インタプリタ割込み間隔時間の調整 125msec → 50msec
+    * curs-keyin タイムアウト時間の調整 50msec → 20msec
+    * \*Grep\* バッファの初期 ContentPath を設定。
+    * EditBuffer の初期 ContentPath 設定に誤りがあり、正しいパスが取得できないバグを修正。
+    * 入力関連の設定値をチューニング(INPUT_TIMEOUT, BLINK_FACTk, KEY_REPEAT_ACCEL_DELAY, KEY_REPEAT_ACCEL_MAXLINE, BLINK_FACT)
 ## 1.5.11 (2021/12/23 かしゆか誕生日バージョン)
 * Perfume更新
     * コルーチン終了時にCのスタックを自動的に開放するようになった。
