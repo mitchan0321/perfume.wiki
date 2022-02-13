@@ -9,10 +9,10 @@
  / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20220213.zip)
 
 1.5.0 リリースよりPerfumeで書かれたテキストエディタである[[pmacsエディタ]]を同梱しています。
-また、簡単に導入できるようバイナリパッケージを用意しました。
+また、Linux Ubuntu で簡単に導入できるようバイナリパッケージを用意しました。
 こちらのリンクよりダウンロード可能です。
 
-Linux実行バイナリーのダウンロード → [Download](https://github.com/mitchan0321/perfume/releases)
+Linux Ubuntu 用実行バイナリーのダウンロード → [Download](https://github.com/mitchan0321/perfume/releases)
 
 ## Announce
 * 2022/02/13 バージョン 1.5.13 リリース (tag: PRFM_20220213)
