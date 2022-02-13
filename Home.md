@@ -12,7 +12,7 @@
 また、簡単に導入できるようバイナリパッケージを用意しました。
 こちらのリンクよりダウンロード可能です。
 
-[Download](https://github.com/mitchan0321/perfume/releases)
+Linux実行バイナリーのダウンロード → [Download](https://github.com/mitchan0321/perfume/releases)
 
 ## Announce
 * 2022/02/13 バージョン 1.5.13 リリース (tag: PRFM_20220213)
