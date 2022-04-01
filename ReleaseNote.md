@@ -6,7 +6,7 @@
     * File::set-omit-cr を File::set-ignore-cr に変更
     * standard-io-command-templ.prfm に対してファイル入力エンコーディングを指定するグローバル変数 STDIO_FILE_ENCODING を新設。 
 * Pmacs更新
-    * config 変数に TOP_OF_STATUS_BAR を追加。&gt;t&lt;に設定することで、ステータスバーを編集ウインドウの上部に表示する。
+    * config 変数に TOP_OF_STATUS_BAR を追加。&lt;t&gt;に設定することで、ステータスバーを編集ウインドウの上部に表示する。
     * internal-stat コマンドを作成。デバッグ用に \*Scratch\* バッファにインタプリタ内部情報を表示する。Ctrl+Alt+F12 にバインド。
     * kill-interp 実行時（Ctrl+K in \*Scratch\* バッファ）に stdin/stdout/stderr を強制的に生成するようにした。
     * \*Buffer List\* のバッファ名表示を、一番長いバッファ名に合わせて可変にした。
