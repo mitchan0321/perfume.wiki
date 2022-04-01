@@ -1,15 +1,25 @@
 [[Home]]
 
 ***
-## 1.5.20 (2022/03/14)
+## 1.5.21 (2022/04/01)
 * Perfume更新
+    * File::set-omit-cr を File::set-ignore-cr に変更
+    * standard-io-command-templ.prfm に対してファイル入力エンコーディングを指定するグローバル変数 STDIO_FILE_ENCODING を新設。 
+* Pmacs更新
+    * config 変数に TOP_OF_STATUS_BAR を追加。&gt;t&lt;に設定することで、ステータスバーを編集ウインドウの上部に表示する。
+    * internal-stat コマンドを作成。デバッグ用に \*Scratch\* バッファにインタプリタ内部情報を表示する。Ctrl+Alt+F12 にバインド。
+    * kill-interp 実行時（Ctrl+K in \*Scratch\* バッファ）に stdin/stdout/stderr を強制的に生成するようにした。
+    * \*Buffer List\* のバッファ名表示を、一番長いバッファ名に合わせて可変にした。
+    * open-file で \*Directory\* がリークするのを直した。
+## 1.5.20 (2022/03/14)
+* Pmacs更新
     * grepコマンドの初期ディレクトリパスの末尾に "/" を追加した。
     * デフォルトのカーソルブリンクの速度を早くした。
 ## 1.5.19 (2022/03/10)
-* Perfume更新
+* Pmacs更新
     * デフォルトのタブ幅を変更する set-tab-width コマンドを追加。
 ## 1.5.18 (2022/02/28)
-* Perfume更新
+* Pmacs更新
     * ウィンドウのステータス行および、\*Buffer List\* 中のDOSタイプインジケータ表示の表示位置を変更した。
     * ファイルをバッファに読み込んだ時に文字コードのデコード処理に失敗したときにメッセージを表示するようにした。
     * ディレクトリエディタを開いたときに、表示を更新するようにした。
