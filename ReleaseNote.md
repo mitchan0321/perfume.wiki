@@ -3,7 +3,7 @@
 ***
 ## 1.5.21 (2022/04/01)
 * Perfume更新
-    * File::set-omit-cr を File::set-ignore-cr に変更
+    * File::set-omit-cr を File::set-ignore-cr に変更、プロパティ値も同様に File::stat の omit-cr を ignore-cr に変更。
     * standard-io-command-templ.prfm に対してファイル入力エンコーディングを指定するグローバル変数 STDIO_FILE_ENCODING を新設。 
 * Pmacs更新
     * config 変数に TOP_OF_STATUS_BAR を追加。&lt;t&gt;に設定することで、ステータスバーを編集ウインドウの上部に表示する。
