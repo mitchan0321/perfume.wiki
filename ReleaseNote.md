@@ -1,6 +1,12 @@
 [[Home]]
 
 ***
+## 1.5.22 (2022/04/15)
+* Perfume更新
+    * バッファを補完機能付きバッファ名入力で切り替える buffer-list-completion エディタコマンドを追加。
+    * BList モードのキーバインドに CTRL+B → buffer-list-completion を追加。
+    * Interp バッファのキーワードハイライトを修正。
+    * ミニバッファのバックグラウンド色を修正。
 ## 1.5.21 (2022/04/01)
 * Perfume更新
     * File::set-omit-cr を File::set-ignore-cr に変更、プロパティ値も同様に File::stat の omit-cr を ignore-cr に変更。
