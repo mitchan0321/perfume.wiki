@@ -46,3 +46,4 @@ pmacsエディタとは、プログラミング言語Perfumeにより書かれ�
 19. [[grep検索|pm_19_grep]]
 20. [[manビューア|pm_20_man]]
 21. [[PWikiモード|pm_21_pwiki-mode]]
+90. [[Pmacsカスタマイズ|pm_90_custom]]
