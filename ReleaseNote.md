@@ -10,7 +10,7 @@
     * モード選択の仕組みを変更し、ユーザカスタマイズファイルからもモードの指定を可能にした。
     * show-message のバグを修正。
 ## 1.5.22 (2022/04/15)
-* Perfume更新
+* Pmacs更新
     * バッファを補完機能付きバッファ名入力で切り替える buffer-list-completion エディタコマンドを追加。
     * BList モードのキーバインドに CTRL+B → buffer-list-completion を追加。
     * Interp バッファのキーワードハイライトを修正。
