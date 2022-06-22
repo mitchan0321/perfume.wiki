@@ -1,6 +1,21 @@
 [[Home]]
 
 ***
+## 1.5.29 (2022/06/22)
+* Perfume更新
+    * setupスクリプト中のエラーを検出できるようにした。
+* Pmacs更新
+    * 対応括弧ハイライトの色を変更した。
+    * \*Buffer List\* とウィンドウステータス行の表示レイアウトを変更し、Unixテキスト、DOSテキストの判別をしやすくした。
+    * Shift+F5 でカーソル位置のワードの即時 grep を行う grep-curent-word コマンドを追加した。
+    * Shift+f6 でカーソル位置のワードの即時 man を行う man-current-word コマンドを追加した。
+    * smart-move-forward/smart-move-backward/select-region-word において、"-" 文字も文字の一部として判別するようにした。
+    * ミニバッファ入力において Ctrl+V によるコピーバッファの貼り付けを行えるようにした。
+    * ALT+w をカーソル位置のワードをリージョンに設定するコマンド select-region-word にバインドした。また、当該コマンドのワード選択精度を向上した。
+    * ファイル出力のタイプを UNIX とする set-nodos コマンド、DOS タイプとする set-dos コマンドを追加した。
+    * ALT+space について、start-region コマンドにキーバインドした。Android 等、CTRL+space がシステムで使用されているようなシステムではALT+spaceが使用可能となった。
+    * 複数行のリージョンが設定された状態での paste-buffer のバグを修正した。
+    * マニュアルをレイアウトのみ若干修正した。
 ## 1.5.28 (2022/06/15)
 * Perfume更新
     * Makefile の CLANGコンパイラ判定を修正した。
