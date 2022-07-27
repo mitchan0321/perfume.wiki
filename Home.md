@@ -3,18 +3,20 @@
 日本の某テクノポップユニットが好きすぎて、プログラミング言語の名前に彼女達のユニット名を付けてしまいました。
 
 ## 最新版
-最新版は 1.5.29 (PRFM_20220622) です。
- [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20220622)
+最新版は 1.6.0 (PRFM_20220727_PLASMA) です。
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20220727_PLASMA)
  / [[ReleaseNote]]
- / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20220622.zip)
+ / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20220727_PLASMA.zip)
 
 1.5.0 リリースよりPerfumeで書かれたテキストエディタである[[pmacsエディタ]]を同梱しています。
 また、Linux (Ubuntu、Red Hat Enterprise Linux および、FreeBSD) で簡単に導入できるようバイナリパッケージを用意しました。
 こちらのリンクよりダウンロード可能です。
 
-Ubuntu / Red Hat Enterprise Linux / FreeBSD 用実行バイナリーのダウンロード → [Download](https://github.com/mitchan0321/perfume/releases)
+Ubuntu / Red Hat Enterprise Linux / FreeBSD / Android(ARM) 用実行バイナリーのダウンロード → [Download](https://github.com/mitchan0321/perfume/releases)
 
 ## Announce
+* 2022/07/27 ニューアルバム PLASMA リリース記念！！ バージョン 1.6.0 リリース (tag: PRFM_20220727_PLASMA)
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20220727_PLASMA) / [[ReleaseNote]]
 * 2022/06/22 バージョン 1.5.29 リリース (tag: PRFM_20220622)
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20220622) / [[ReleaseNote]]
 * 2022/06/15 バージョン 1.5.28 リリース (tag: PRFM_20220615)
