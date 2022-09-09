@@ -8,13 +8,20 @@
 
 ### 2. カスタマイズ用のファイルを作成します。
 
+    (Pmacsの動作をカスタマイズしたい場合は以下のファイルを作成します)
     % touch ~/.pmacs/pmacs.conf
+    
+    (デフォルトのキーバインドをカスタマイズしたい場合は以下のファイルを作成します)
     % touch ~/.pmacs/default.key
+    
     (以下のモードキーバンドファイルは必要に応じて作成します)
     % touch ~/.pmacs/Mode-C.key
     % touch ~/.pmacs/Mode-Java.key
-    % touch ~/.pmacs/theme.conf
     ....
+    
+    (テーマカラーをカスタマイズしたい場合は以下のファイルを作成します)
+    % touch ~/.pmacs/theme.conf
+
 ``
 
 ## カスタマイズ方法
