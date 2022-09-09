@@ -13,6 +13,7 @@
     (以下のモードキーバンドファイルは必要に応じて作成します)
     % touch ~/.pmacs/Mode-C.key
     % touch ~/.pmacs/Mode-Java.key
+    % touch ~/.pmacs/theme.conf
     ....
 ``
 
@@ -45,3 +46,17 @@ $(HOME)/.pmacs/Mode-[モード名].key ファイルには、モード毎に設�
 
 このファイルは、モードの設定が必要になったときに毎回読み込まれ、各モードのキーバインドを上書きします。
 このファイル自身もPerfumeのプログラムなので、行末には ";" を忘れないようにしてください。
+
+### 4. テーマ毎の画面の配色
+$(HOME)/.pmacs/theme.conf ファイルは、各テーマごとの色データベースに設定する配色、描画属性（太字、斜体、下線、強調、低輝度、反転など）のカスタマイズを記述します。
+
+    (例)
+    case $THEME
+    MODERN {
+        set-color-name INTERP_PROMPT_HILIGHT      [WUtil color-pair GREEN   WHITE   ] attr: ($A_ITALIC $A_UNDERLINE $A_BOLD);
+        set-color-name COMMENT_HILIGHT            [WUtil color-pair WHITE   WHITE   ] attr: ($A_ITALIC $A_DIM);
+        set-color-name REGION_HILIGHT             [WUtil color-pair WHITE   WHITE   ] attr: ($A_STANDOUT $A_DIM);
+    }
+    ;;
+
+変更するテーマは case 文の枝で指定します。set-color-name で色データーベース名を指定します。詳細は lib/pmacs-theme.prfm ファイルを参照してください。
