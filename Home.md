@@ -16,7 +16,7 @@ Ubuntu / Red Hat Enterprise Linux / FreeBSD / Android(ARM) 用実行バイナリ
 
 ## Announce
 * 2022/09/10 バージョン 1.6.1 リリース (tag: PRFM_20220910)
- [Source](https://github.com/mitchan0321/perfume/tree/PRFM_2022910) / [[ReleaseNote]]
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20220910) / [[ReleaseNote]]
 * 2022/07/27 ニューアルバム PLASMA リリース記念！！ バージョン 1.6.0 リリース (tag: PRFM_20220727_PLASMA)
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20220727_PLASMA) / [[ReleaseNote]]
 * 2022/06/22 バージョン 1.5.29 リリース (tag: PRFM_20220622)
