@@ -17,7 +17,7 @@
     * キー入力で Backspace が 0x7f を返す際のキーマップと新しいキーシンボル KEY_DEL を追加した。
     * key-binding-list のグループ表示を変更し、キーシンボルの項目を追加した。
 * Perfume更新
-    * Integer と Real の比較メソッドの真の場合の戻り値を <t> に修正した。今までは、非 <nil> であった。
+    * Integer と Real の比較メソッドの真の場合の戻り値を &lt;t&gt; に修正した。今までは、非 &lt;nil&gt; であった。
 ## 1.6.0 (2022/07/27)
 * Pmacs更新
     * grep-current-word の grep オプションを '-rnHe' から '-nHe' へ変更し、カレントディレクト内のみの検索となるようにした。
