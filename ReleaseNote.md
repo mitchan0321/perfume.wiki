@@ -10,7 +10,7 @@
     * Taskシステム
         * タスク開始初期値をタスク生成時の時刻に設定するようになった。
         * タスク終了時のプロシージャを設定できるようになった。
-        * タスクに標準入出力を設定する Task::set-stdin, set-stdout, set-stderrr が追加された。
+        * タスクに標準入出力を設定する Task::set-stdin, set-stdout, set-stderr が追加された。
         * 子タスクが親タスクの標準入出力を引き継ぐようになった。
         * ソケットを accept する SysCall::accept を追加した。
         * ソケット/ファイル/ストリームから入力する SysCall::gets を追加した。
