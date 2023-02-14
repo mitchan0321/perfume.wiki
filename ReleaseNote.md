@@ -1,6 +1,37 @@
 [[Home]]
 
 ***
+## 1.7.1 (2023/02/15 あ～ちゃん誕生日バージョン)
+* Perfume更新
+    * exec ユーティリティに待ち合わせを行わない :background オプションを追加した。
+    * make install にて、pmacsコマンド、pmacs-clientコマンドをbinディレクトリにインストールするようになった。
+    * connect コマンドに :noblock オプションを追加し、connect でブロックしなくできるようになった。connect が成功した否かは、新たに追加した connect? コマンドにて非同期に行えるようになった。
+* Pmacs更新
+    * Taskシステム
+        * タスク開始初期値をタスク生成時の時刻に設定するようになった。
+        * タスク終了時のプロシージャを設定できるようになった。
+        * タスクに標準入出力を設定する Task::set-stdin, set-stdout, set-stderrr が追加された。
+        * 子タスクが親タスクの標準入出力を引き継ぐようになった。
+        * ソケットを accept する SysCall::accept を追加した。
+        * ソケット/ファイル/ストリームから入力する SysCall::gets を追加した。
+        * 同名のタスク名ポストフィックスを 1 から開始するように変更した。
+        * サーバに接続する SysCall::connect を追加した。
+    * grepコマンドをタスク化した。これにより非同期での実行が可能になった。
+    * compileコマンドをタスク化した。これにより非同期での実行が可能になった。また、コンパイルコマンドをCOMPILE＿COMMANDとしてconfig化した。
+    * key-binding-list のリスト順を変更した。
+    * カレントカーソル位置から後ろのワードを削除する delete-word-after-current-point を追加した。
+    * Window::key-event-loop をリファクタリングした。
+    * pmacs-server Tasklet と、外部から起動中の Pmacs 内でファイル編集を開始するための pmacs-client を追加した。
+    * BufferBase に、unregist された時に実行するプロシージャを設定する set-unregist-proc/get-unregist-proc を追加した。
+    * スマートインデントを行うか否かを ALWAYS_SMART_INDENT にて指定できるようになった。
+    * ターミナルからのペースト中はスマートインデントが実行されないようになった。
+    * TABを入力された際スマートインデントが起動するが、カーソルが行末にあり、最終文字が空白であった場合はソフトタブを入力するようになった。
+    * ラベル行のスマートインデントのバグを修正した。
+    * ターミナルからのペーストを実行されている間は画面表示を更新しないようになった。
+    * デフォルトキーバインドファイル名を pmacs-default.key に変更した。
+    * パッケージの install.sh にて、$HOME/.pmacs テンプレートファイルをインストールするようになった。
+    * (テスト中) git-* コマンドを pmacs-client を起動するようにし、コミットメッセージを Pmacs 内部でできるようにした。
+    * (テスト中) git-status, git-diff コマンドを追加した。
 ## 1.7.0 (2022/12/23 かしゆか誕生日バージョン)
 * Perfume更新
     * コルーチンライブラリとして [coru](https://github.com/geky/coru) を使用するようになった。
