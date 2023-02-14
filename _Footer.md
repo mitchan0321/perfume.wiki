@@ -1,2 +1,2 @@
 ***
-Copyright(c) 2008-2022 SATO Mitsuhide.
+Copyright(c) 2008-2023 SATO Mitsuhide.
