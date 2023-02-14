@@ -3,7 +3,7 @@
 ***
 ## 1.7.1 (2023/02/15 あ～ちゃん誕生日バージョン)
 * Perfume更新
-    * exec ユーティリティに待ち合わせを行わない :background オプションを追加した。
+    * exec ユーティリティに子プロセスの待ち合わせを行わない :background オプションを追加した。
     * make install にて、pmacsコマンド、pmacs-clientコマンドをbinディレクトリにインストールするようになった。
     * connect コマンドに :noblock オプションを追加し、connect でブロックしなくできるようになった。connect が成功した否かは、新たに追加した connect? コマンドにて非同期に行えるようになった。
 * Pmacs更新
