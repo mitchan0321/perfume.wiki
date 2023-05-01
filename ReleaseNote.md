@@ -1,6 +1,46 @@
 [[Home]]
 
 ***
+## 1.8.0 (2023/05/01)
+* Perfume更新                                                                                                                                        
+    * 新しい Stream、NullStream クラスを追加した。gets/puts において何もしないStreamオブジェクトを生成する。                                         
+    * ?? および ??? において引数がブロックでかつ評価結果がシンボルだった場合、真として処理するよう修正した。                                         
+    * exec ユーティリティの err-to-stdout: パラメータを廃止、新たに err-to: (ストリームオブジェクト) 引数を追加した。                                
+    * pope ユーティリティの out: パラメータに NullStream オブジェクトを指定可能とした。                                                              
+* Pmacs更新                                                                                                                                          
+    * key-binding-list の表示フォーマットを変更。                                                                                                    
+        * All commands section でキー名を表示するようになった。                                                                                      
+        * All commands section キーバインドシーケンスを表示するようになった。                                                                        
+        * "." で始まるコマンド名はリストに表示しないようになった。                                                                                   
+    * Task system の更新。                                                                                                                           
+        * SysCall update-screen を追加。Taskよりバッファが更新したことを通知する時に使用する。                                                       
+        * \*Console\* バッファは更新が発生した場合再描画されるようになった。                                                                         
+        * 各Taskletが SysCall update-screen を使うように修正した。                                                                                   
+        * Task/background/key-input の発生状況により最適な再描画の判断を行うようになった。                                                                     
+    * マウスを使用できるになった。                                                                                                                   
+        * マウスイベントの許可・不許可                                                                                                               
+            * mouse-on によりマウスイベントの処理を開始する。$HOME/.pmacs/startup.prfm に mouse-on を記述することで自動的にマウス機能をオンにできる。
+            * mouse-off によりマウスイベントの処理を終了する。                                                                                       
+        * マウスイベントをキーイベントに変換するドライバの追加。                                                                                     
+        * pmacs-default.key で、以下の機能を定義。                                                                                                   
+            * mouse-1 (press): ウィンドウ選択、カーソル移動または、PWiki/man リンクジャンプ。                                                        
+            * mouse-1 (release): リージョン選択。                                                                                                    
+            * CTRL+mouse-1 (release): リージョン追加選択。                                                                                           
+            * mouse-2 (press): PWiki/man リンクバック。                                                                                              
+            * mouse-3 (release): リージョンコピー。                                                                                                  
+            * CTRL+mouse-3 (release): リージョンカットまたはペースト。                                                                               
+            * mouse-4 (press): 上行スクロール。                                                                                                      
+            * CTRL+mouse-4 (press): 上ページスクロール。                                                                                             
+            * mouse-5 (press): 下行スクロール。                                                                                                      
+            * CTRL+mouse-5 (press): 下ページスクロール。                                                                                             
+            * (※) mouse-1: 左ボタン、mouse-2: 中央ボタン、mouse-3: 右ボタン、mouse-4: ホイール上、mouse-5: ホイール下                                
+        * マウスホイールの移動行数については、MOUSE_WHEEL_COUNT で設定可能(デフォルトは3)。                                                          
+    * バッファリストのバッファ名部分をマウスクリッカブルなリンクに変更した。                                                                         
+    * diredのファイル名部分をマウスクリッカブルなリンクに変更した。                                                                                  
+    * list-config のフォーマットを変更した。                                                                                                         
+    * Alt+c を list-config、Alt+s を set-config にキーバインドした。                                                                                 
+    * paste-buffer でリージョン選択が逆順であった場合のバグを修正した。                                                                              
+    * man コマンドでエラーを出力しないようにした。                                                                                                   
 ## 1.7.2 (2023/03/21)
 * Perfume更新
     * expand の変数展開において、出力フォーマットを指定できるようになった。 ex) "${num:%05d}" expand
