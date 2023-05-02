@@ -6,7 +6,7 @@
     * 新しい Stream、NullStream クラスを追加した。gets/puts において何もしないStreamオブジェクトを生成する。                                         
     * ?? および ??? において引数がブロックでかつ評価結果がシンボルだった場合、真として処理するよう修正した。                                         
     * exec ユーティリティの err-to-stdout: パラメータを廃止、新たに err-to: (ストリームオブジェクト) 引数を追加した。                                
-    * pope ユーティリティの out: パラメータに NullStream オブジェクトを指定可能とした。                                                              
+    * pipe ユーティリティの out: パラメータに NullStream オブジェクトを指定可能とした。                                                              
 * Pmacs更新                                                                                                                                          
     * key-binding-list の表示フォーマットを変更。                                                                                                    
         * All commands section でキー名を表示するようになった。                                                                                      
