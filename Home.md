@@ -3,10 +3,10 @@
 日本の某テクノポップユニットが好きすぎて、プログラミング言語の名前に彼女達のユニット名を付けてしまいました。
 
 ## 最新版
-最新版は 1.7.2 (PRFM_20230321) です。
- [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20230321)
+最新版は 1.8.0 (PRFM_20230501) です。
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20230501)
  / [[ReleaseNote]]
- / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20230321.zip)
+ / [Download](https://github.com/mitchan0321/perfume/archive/PRFM_20230501.zip)
 
 1.5.0 リリースよりPerfumeで書かれたテキストエディタである[[pmacsエディタ]]を同梱しています。
 また、Linux (Ubuntu、Red Hat Enterprise Linux および、FreeBSD) で簡単に導入できるようバイナリパッケージを用意しました。
@@ -15,7 +15,8 @@
 Ubuntu / Red Hat Enterprise Linux / FreeBSD / Android(ARM) 用実行バイナリーのダウンロード → [Download](https://github.com/mitchan0321/perfume/releases)
 
 ## Announce
-## 1.7.2 (2023/03/21)
+* 2023/05/01 バージョン 1.8.0 リリース！！ (tag: PRFM_20230501)
+ [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20230501) / [[ReleaseNote]]
 * 2023/03/21 バージョン 1.7.2 リリース！！ (tag: PRFM_20230321)
  [Source](https://github.com/mitchan0321/perfume/tree/PRFM_20230321) / [[ReleaseNote]]
 * 2023/02/15 あ～ちゃん誕生日記念！！ バージョン 1.7.1 リリース！！ (tag: PRFM_20230215_A34)
