@@ -1,6 +1,49 @@
 [[Home]]
 
 ***
+## 1.8.1 (2023/06/05)                                                                                                                                         
+* Perfume更新                                                                                                                                                 
+    * 等しくないを問い合わせる neq? コマンドを追加した(eq? の逆関数)。                                                                                        
+    * String::repeat を pmacs から標準メソッドへ移動した。                                                                                                    
+    * サンプルプログラム hanoi を追加した。                                                                                                                   
+    * fork-exec の際にリークしていた socket, accept, connect に対して FD_CLOEXEC を指定するようになった。                                                     
+    * fork-exec に environ: オプションにより環境変数を渡せるようになった。                                                                                    
+    * Makefile のCオプションに -gdwarf-4 フラグを追加した。これは、valgrind が clang14 の DWARF5 を正しく読み込めないためである。                             
+    * valgrind の未初期化領域のワーニングを減らすため、GC_MALLOC の取得領域を完全にクリアするようにした。                                                     
+    * プロセスおよびプロセスグループにシグナルを送信する kill/killpg コマンドを追加した。                                                                     
+    * File::gets における noblock が t の場合の挙動を変更し、完全にブロックしないようにした。                                                                
+    * exec.prfm の修正                                                                                                                                        
+        * environ: オプションにより、環境変数を渡せるようになった。                                                                                           
+        * pid-proc: オプションにより子プロセスのプロセスIDを取得できるようになった。                                                                          
+        * verbose: オプションにより内部状態を詳細に出力できるようになった。                                                                                   
+        * add-event-queue で追加されたイベントの順に優先順位をもって入力を処理するようになった。                                                              
+        * 入出力チャネルの select 待ち時間を 5msec に変更した。                                                                                               
+* Pmacs更新                                                                                                                                                   
+    * 新機能                                                                                                                                                  
+        * ウィンドウ上で動作するシェルターミナルである terminal コマンドと Term モードを追加した。                                                            
+        * シェルターミナルに対して入力情報を送信する以下のコマンドを追加した。                                                                                
+            * terminal-enter-command Enter キーにより、バッファ内文字列をシェルへの入力として送信                                                             
+            * terminal-send-eof -> Ctrl+D を送信                                                                                                              
+            * terminal-send-break -> Ctrl+C を送信                                                                                                            
+            * terminal-send-quit -> Ctrl+\\ を送信                                                                                                            
+            * terminal-send-suspend -> Ctrl+Z を送信                                                                                                          
+            * Term モードのキー Prefix として Ctrl+\\ 新設した                                                                                                
+    * Interp モードのワードハイライトを変更した。                                                                                                             
+    * buffer-list のヘッダガイダンス出力に get-keybind-string を使用することで、実際のキーバインドを表示するようになった。                                    
+    * MODERN テーマにおける inactive なウィンドウの色を灰色または黒に変更した。                                                                               
+    * pmacs-server のメッセージを修正した(git-* → pmacs-server-*)。                                                                                           
+    * man コマンドの実装を pipe から Task に変更した。                                                                                                        
+    * モード内で Prefix キーを定義する add-prefix 命令を追加した。                                                                                            
+    * OSタイプを config 変数 OSTYPE に設定するようになった。                                                                                                  
+    * Window::resize-window がアトミックな処理となった。                                                                                                      
+    * シェルターミナルのシェルに対して環境変数を設定する TERMINAL_ENV config 変数を追加した。                                                                 
+    * カーソル関連の修正                                                                                                                                      
+        * curs-keyin に与える BLINK_FACT の単位を msec に変更した。これにより、カーソルブリンクの周期が一定となった。                                         
+        * キーリピート判定の最大繰り返し回数を 8 → 4 に変更した。                                                                                             
+    * タスク関連の修正                                                                                                                                        
+        * タスクへのディスパッチの際に割り込みタイマーの初期化を行うようになった。                                                                            
+        * suspend/resumeの際の、タスクのステータスの保存/復帰の誤りを修正した。                                                                               
+        * Task ローカル変数の setter/getter として set-client/get-client を追加した。                                                                         
 ## 1.8.0 (2023/05/01)
 * Perfume更新                                                                                                                                        
     * 新しい Stream、NullStream クラスを追加した。gets/puts において何もしないStreamオブジェクトを生成する。                                         
