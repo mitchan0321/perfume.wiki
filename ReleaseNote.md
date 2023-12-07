@@ -1,6 +1,60 @@
 [[Home]]
 
 ***
+## 1.9.0 (2023/12/23)
+* Perfume更新
+    * コマンドライン引数を DEFAULT_DIRENT_ENCODING(デフォルトは UTF-8)でデコードするようになった。
+    * コルーチンのスタックトレースを取得する Coro::get-stacktrace を追加した。
+    * wait コマンドに :noblock オプションを追加し、指定のプロセスIDが終了していない場合ブロックしないようになった。また、戻り値として、プロセスIDと終了コードのリストを返却するようになった。
+    * ユーティリティコマンドとして、telnet および telnet-server を追加した。
+    * 文字幅を調整するための Font Calibration Library を作成した。Pmacsで文字幅を計算する際に wcwidth (X/Open関数) の代わりに使用する。
+        * perfume/misc/default.fcab ファイルは、Windows Terminal と PlemolJP フォントで調整したサンプルの補正ファイル。
+    * 文字エンコードで文字列受信の際にデータ未達によりデコードエラーが発生したと考えられる状況の際に TE_BADENCODELESSLENGTH エラーを返すようになった。
+        * このエラーを受け取った場合は、アプリケーションは追加でデータを受信した後再度文字のデコードを試みることができるようになった。
+    * 文字のエンコード名の変更と追加
+        * UTF-8F → UTF-8/F に変更。このエンコードでは、文字列デコードの際にエラーが発生した場合もデコードを続けることができる。エラーが発生した際、ダミー文字として u+2592 が表示される。
+        * EUC-JP/F を新設。このエンコードでは、文字列デコードの際にエラーが発生した場合もデコードを続けることができる。
+        * Shift-JIS/F を新設。このエンコードでは、文字列デコードの際にエラーが発生した場合もデコードを続けることができる。
+    * 文字列のエンコード/デコードのメソッド化。
+        * RAWエンコーディングで読み込んだ文字列を String::udecode メソッドでデコードできるようになった。
+        * Unicodeにデコード済みの(通常の文字列)を String::uencode メソッドでエンコードできるようになった。
+    * File::get で、RAW I/O モードを設定するため File::set-rawio メソッドを新設した。
+        * RAW I/O モードに設定されたファイルは、システムコール read(2) を用いてファイルまたはソケットからデータを読み込む。このとき、特にソケットの場合に 0が返却された際の動作をアプリケーションで選択可能になる。
+        * RAW I/O モードに設定された際は、文字列のデコードは行われず、RAW データ文字列が返される。String::udecode を用いてアプリケーションで文字のデコードを行う必要がある。
+            * このデコードのとき、ソケットからのデータ未達により TE_BADENCODELESSLENGTH エラーが返されることがある。この場合は追加でデータを読み込み、再度文字のデコードを行うことができる。
+    * copy ユーティリティが RAW I/O モードを使用するようになった。
+* Pmacs更新
+    * ウィンドウステータス行にバッファモードとともにキーバインドモード(pmacs or emacs)を表示するようになった。
+    * pmacs-server において、対象ファイルのオープンがエラーだった場合の終了ステータス '5' を追加した。
+    * タスクでエラーが発生した場合、コルーチンからスタックトレース情報を取得し、\*Console\* バッファにログ出力するようになった。
+    * terminal アプリのシェル環境変数 TERM に "dumb" を設定するようにした。
+    * terminal アプリで簡単な開始メッセージを表示するようにした。
+    * ミニウィンドウ中での入力中の Ctrl+G を ESC 押下送出にした。
+    * 分割している全ウィンドウに対してカーソルを移動する以下のコマンド群を追加した。
+        * all-window-scroll-up ← Ctrl+Shift+Alt+[↑]
+        * all-window-scroll-down ← Ctrl+Shift+Alt+[↓]
+        * all-window-scroll-right ← Ctrl+Shift+Alt+[→]
+        * all-window-scroll-left ← Ctrl+Shift+Alt+[←]
+        * all-window-page-down ← Ctrl+Shift+Alt+[PgDn]
+        * all-window-page-up ← Ctrl+Shift+Alt+[PgUp]
+        * all-window-top-of-buffer ← Ctrl+Shift+Alt+[HOME]
+        * all-window-bottom-of-buffer ← Ctrl+Shift+Alt+[END]
+    * 文字幅の計算に Font Calibration Library を使用するようになり、3文字幅以上の文字についても使用できるようになった。
+        * fclib を使用するために、load-font-calib "フォント補正ファイルのパス”; とすることで機能を有効にする。
+    * set-times コマンドが入力値をミニウィンドウに表示するようになった。
+    * search-word-forward/search-word-backward コマンドを追加した。このコマンドではサーチ文字列を入力後に一番近くの検索語まで直接カーソルがジャンプする。
+        * search-word-forward ← Alt+F
+        * search-word-backward ← Alt+B
+    * 従来の search-forward/search-backword コマンドは、バッファの行数がコンフィグ変数 SEARCH_WORD_THRESHOLD で指定された行数以上となった場合、search-word-\* コマンドにマイグレーションされる。
+    * バッファリスト上で "s" を押下することでバッファを直接保存できるようになった。
+    * 新しいウィンドウ分割パターン（T字型3分割）ができるようになった。
+        * split-tridivide[1234]-window ← Alt-F1, Alt-F2, Alt-F3, Alt-F4
+    * ミニバッファ入力中の Ctrl+[DEL] が、入力バッファを全て消去するようになった。
+    * \*Terminal\* バッファでバッファの終端まで移動 (Ctrl+Alt+[↓], Ctrl+[END]) の際、バッファの終端ではなくプロンプトの末尾に移動するようになった。
+    * バグ修正
+        * マクロ中でウィンドウを切り替えた際に切り替え先のウィンドウでマクロを実行するようにした。
+        * マクロ実行中にミニバッファ入力が発生した際も最後までマクロが動作するようになった。
+        * \*Terminal\* バッファでバッファの終端まで移動 (Ctrl+Alt+[↓], Ctrl+[END]) の際、バッファの終端ではなくプロンプトの末尾に移動するようになった。
 ## 1.8.1 (2023/06/05)                                                                                                                                         
 * Perfume更新                                                                                                                                                 
     * 等しくないを問い合わせる neq? コマンドを追加した(eq? の逆関数)。                                                                                        
