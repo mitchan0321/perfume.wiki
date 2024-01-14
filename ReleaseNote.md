@@ -45,7 +45,7 @@
     * search-word-forward/search-word-backward コマンドを追加した。このコマンドではサーチ文字列を入力後に一番近くの検索語まで直接カーソルがジャンプする。
         * search-word-forward ← Alt+F
         * search-word-backward ← Alt+R
-    * 従来の search-forward/search-backword コマンドは、バッファの行数がコンフィグ変数 SEARCH_WORD_THRESHOLD で指定された行数以上となった場合、search-word-\* コマンドにマイグレーションされる。
+    * 従来の search-forward/search-backword コマンドは、バッファの行数がコンフィグ変数 SEARCH_WORD_THRESHOLD で指定された行数以上となった場合、search-word-\* コマンドにフォワードされる。
     * バッファリスト上で "s" を押下することでバッファを直接保存できるようになった。
     * 新しいウィンドウ分割パターン（T字型3分割）ができるようになった。
         * split-tridivide[1234]-window ← Alt-F1, Alt-F2, Alt-F3, Alt-F4
