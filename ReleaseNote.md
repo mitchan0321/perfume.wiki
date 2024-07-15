@@ -1,6 +1,38 @@
 [[Home]]
 
 ***
+## 1.11.0 (2024/07/14)
+* Perfume更新
+    * Vector::insert! および Vector::delete! メソッドを追加した。
+    * マニュアルを更新した。
+* Pmacs更新
+    * 以下のエディタコマンドを追加した。
+        * dired-open-next-window, dired-open-previous-window: diredモードで、他のウィンドウでファイルを開く
+        * mouse-dired-click-next-window, mouse-dired-click-previous-window: diredモードで、他のウインドウでファイルを開く
+        * buffer-list-open-next-window, buffer-list-open-previous-window: BListモードで、他のウインドウでバッファを開く
+        * mouse-buffer-click-next-window, mouse-buffer-click-previous-window: BListモードで、マウスによる別ウインドでバッファを開く
+        * all-window-scroll-down, all-window-scroll-up: 全ウィンドウをスクロールアップ/ダウンする
+        * all-window-page-down, all-window-page-up: 全ウィンドウをページアップ/ダウンする
+        * store-buffer, bind-stored-buffer: 現在のバッファ名を記憶する/記憶したバッファを開く
+    * 以下のキーバインドの追加
+        * (diredモード) o -> dired-open-next-window
+        * (diredモード) O -> dired-open-previous-window
+        * (diredモード) Ctrl+mouse 1 button -> mouse-dired-click-next-window
+        * (diredモード) Alt+mouse 1 button -> mouse-dired-click-previous-window
+        * (BListモード) o -> buffer-list-open-next-window
+        * (BListモード) O -> buffer-list-open-previous-window
+        * (BListモード) mouse-buffer-click-next-window
+        * (BListモード) mouse-buffer-click-previous-window
+        * Alt+mouse scroll dwon -> all-window-scroll-down
+        * Alt+mouse scroll up -> all-window-scroll-up
+	* Ctrl+Alt+mouse scroll down -> all-window-page-down
+        * Ctrl+Alt+mouse scroll up -> all-window-page-up
+        * Alt+m -> store-buffer
+        * Alt+M -> bind-stored-buffer
+    * バッファリストのヘルプ表示を変更した。
+    * diredモードのファイル権限ビット表示をUnixの 'ls -l' 表示に合わせた。
+    * 大きいファイルの編集時の高速化を行った。
+    * Undo/Redo のバグを修正した。
 ## 1.10.0 (2024/06/26)
 * Perfume更新
     * エンコーディングに UTF-16LE, UTF-16BE およびこれにエラーを許容する UTF-16LE/F, UTF-16BE/F を追加した。
