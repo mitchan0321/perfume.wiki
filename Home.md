@@ -153,6 +153,7 @@ Ubuntu / Red Hat Enterprise Linux / FreeBSD / Android(ARM) 用実行バイナリ
  / [ReleaseNote](https://github.com/mitchan0321/perfume/wiki/RelNote20141223)
 
 ## Document
+* [Perfumeイントロダクション](https://github.com/mitchan0321/perfume/blob/master/README.md)
 * [[pmacsエディタ]]
 * [PDF manual](https://github.com/mitchan0321/perfume/raw/master/doc/manual.pdf)
 * [[サンプル]]
